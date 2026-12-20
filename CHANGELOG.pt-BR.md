@@ -1,0 +1,22 @@
+# Novidades do HerdScope
+
+<!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
+
+## 1.0.0 — 2026-12-20
+
+Primeira versão pública do HerdScope, para Way of the Hunter 2 e Hunting Simulator 3.
+
+### Novo
+
+- **Geral:** leitura automática dos saves dos dois jogos, sem nunca alterá-los, com um histórico que fica só no seu computador.
+- **Geral:** telas, datas e números em português ou inglês, conforme o idioma do Windows.
+- **Geral:** atualização pelo próprio app, em Configurações, com as novidades de cada versão antes de instalar.
+- **Geral:** três níveis de usuário, do Novato, em que o app mostra tudo, ao Guarda Florestal, em que você descobre e anota.
+- **Geral:** Painel com a população por espécie, os seus abates, os recordes e onde você perde pontos na caça.
+- **Geral:** Mapa com rebanhos, zonas de necessidade, pontos de interesse, abates e os seus próprios pontos.
+- **Geral:** tela Rebanhos, com todos os rebanhos do save numa lista com filtros.
+- **Geral:** Histórico com o que mudou entre as gravações e o registro de abates, que pode ser levado para o Excel.
+- **WOTH2:** caderno de cada rebanho, com previsão de estrelas, etiquetas, notas e aviso de último ano de vida.
+- **WOTH2:** importação das anotações exportadas do Toybox.
+- **HS3:** horários da rotina de cada espécie, calculados pelo nascer e pelo pôr do sol do mapa.
+- **HS3:** medalha de cada animal abatido e quanto falta para a próxima.

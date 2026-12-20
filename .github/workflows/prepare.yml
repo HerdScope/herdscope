@@ -1,0 +1,32 @@
+# Cria o rascunho de uma versão, com as novidades de notes/<versão>.md e a hora de publicar.
+# Depois, o instalador, a assinatura e o latest.json são enviados ao rascunho, e publish.yml publica.
+name: Prepare release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version, e.g. 1.0.0"
+        required: true
+      publish_at:
+        description: "When to publish, in UTC (e.g. 2027-01-07T17:00:00Z); empty = as soon as the files are there"
+        required: false
+permissions:
+  contents: write
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Create the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+        run: |
+          set -eu
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "invalid version: $VERSION"; exit 1; }
+          when="${PUBLISH_AT:-$(date -u +%Y-%m-%dT%H:%M:%SZ)}"
+          date -u -d "$when" > /dev/null
+          cp "notes/$VERSION.md" body.md
+          printf '\n<!-- publish-at: %s -->\n' "$when" >> body.md
+          gh release create "v$VERSION" --draft --target "$GITHUB_SHA" --title "HerdScope $VERSION" --notes-file body.md

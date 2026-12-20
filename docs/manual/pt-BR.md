@@ -1,0 +1,174 @@
+# Manual do HerdScope
+
+O HerdScope lê os saves dos seus jogos de caça e mostra mapas, rebanhos e zonas de necessidade. Ele funciona com **Way of the Hunter 2** (WOTH2) e **Hunting Simulator 3** (HS3), no Windows.
+
+> O HerdScope só lê os saves: ele nunca altera os jogos nem os arquivos deles. É um projeto independente, sem vínculo com os estúdios que fazem os jogos.
+
+## Instalar e começar
+
+1. Abra o instalador do HerdScope. O Windows pode mostrar um aviso de aplicativo desconhecido; confira se o arquivo veio da página oficial do HerdScope antes de continuar.
+2. Na primeira abertura, escolha o idioma e o seu nível. Os dois podem ser trocados depois.
+3. Jogue normalmente. Os saves que já existem são lidos na hora e aparecem na tela **Início**.
+
+Deixe o HerdScope aberto enquanto joga: ele lê o save alguns segundos depois de cada gravação do jogo. Se estiver fechado, ele lê só a gravação mais recente quando for aberto, e o histórico fica menos detalhado.
+
+### Se os seus saves não aparecerem
+
+- Abra o jogo e jogue até ele gravar.
+- Em **Configurações**, na parte **Saves**, veja se a pasta é a certa. Use **Escolher pasta…** se o jogo grava em outro lugar, ou **Acrescentar pasta…** para acompanhar mais de uma.
+- Confira se o save está marcado na lista de saves encontrados.
+
+## Níveis de usuário
+
+O nível decide quanto o app mostra e quanto você descobre e anota. Trocar de nível nunca apaga anotações.
+
+- **Novato:** o app mostra tudo o que o save traz sobre cada rebanho. Você acompanha e pode pôr nota e cor.
+- **Intermediário:** mostra o mesmo e deixa você ajustar cada animal: situação, etiquetas, favorito, notas e, no WOTH2, estrelas.
+- **Guarda Florestal:** o mapa não diz quantos animais há no rebanho nem qual é o melhor. No WOTH2, você monta o caderno à mão, com membros, ficha e diário. No HS3, esse caderno ainda não existe: há só a nota do rebanho.
+
+O que você anotar vale mais do que o save. A exceção são as estrelas de um abate, que passam a ser as do jogo quando forem mais do que as suas.
+
+## Início
+
+Mostra um cartão para cada save, com a data da última importação e a situação:
+
+- **Em dia:** tudo o que o jogo gravou já foi lido.
+- **Aguardando:** há uma gravação nova para ler.
+- **Erro na leitura:** o arquivo não pôde ser lido. Tente **Importar agora** depois da próxima gravação do jogo.
+- **Não acompanhado:** você desmarcou este save em Configurações.
+- **Save trocado** ou **Leitura pausada:** veja a explicação a seguir.
+
+### Quando o save é trocado
+
+Se o arquivo do save virar outro jogo, um jogo novo ou uma cópia antiga, o HerdScope para de ler e pergunta o que fazer:
+
+- **Limpar e começar de novo:** apaga o histórico e as anotações deste save e lê o arquivo atual. Uma cópia do banco de dados é guardada antes.
+- **Não ler este save:** mantém tudo como está. A leitura volta sozinha quando o save original voltar.
+- **Manter e continuar:** para quem restaurou uma cópia mais antiga do mesmo jogo e vai seguir jogando com ela.
+
+## Painel
+
+![Painel com a população de cada espécie na última importação](img/pt-BR/painel.webp)
+
+Na aba **População** estão os animais da última importação, por espécie, com machos e fêmeas, e a evolução ao longo das importações. Clique numa espécie para ver só ela.
+
+Na aba **Abates** estão as suas estatísticas, com filtros de período, mapa e espécie:
+
+- recordes por espécie, melhor troféu e tiro mais longo;
+- abates por arma, munição, clima, distância e hora do dia;
+- **Todos os abates**, a lista completa.
+
+No HS3, o save guarda também cada tiro. Por isso aparecem a média de cada item da pontuação, em **Onde você perde pontos na caça**, e os tiros de cada abate. Só entram os tiros que acertaram o animal.
+
+## Mapa
+
+![Mapa com rebanhos, divisas dos habitats e descobertas](img/pt-BR/mapa.webp)
+
+Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que aparece: rebanhos, zonas, animais, abates, os seus pontos e o jogador. Os botões **Filtros**, **Painel** e **Calendário / Previsão tempo** escondem partes da tela para o mapa ficar maior.
+
+- Clique num rebanho para ver as zonas e o caderno dele.
+- Clique num rebanho com o botão direito para abrir a anotação.
+- Use **Filtros do jogo** para ligar os pontos de interesse, os nomes das regiões, as estradas e a névoa do mapa.
+
+### Imagem do mapa
+
+A imagem não vem com o HerdScope: ela é tirada do jogo instalado no seu computador e fica só nele. Clique em **Preparar imagem do mapa** na primeira vez. Se o jogo não for encontrado, escolha a pasta dele em **Configurações**. Sem o jogo instalado, os pontos aparecem sem o fundo.
+
+### Zonas de necessidade
+
+Cada rebanho tem zonas de descanso, alimentação e bebida, e o painel mostra os horários da espécie em cada tipo. Os horários são os do relógio do jogo.
+
+- O contorno tracejado é uma zona que você ainda não encontrou no jogo.
+- No WOTH2, o tamanho do círculo é a área da zona.
+- No HS3, o círculo marca só o centro da zona. O tom mais forte é a zona que o rebanho usa com frequência; o mais claro, a de visita rara.
+- No HS3, alimentação e bebida dividem um período ativo: os animais ora comem, ora bebem. O save não diz o que eles fazem naquele momento.
+
+### O que você ainda não encontrou
+
+O mapa começa mostrando só o que você já descobriu no jogo. Ligue **Não encontrados** para ver o resto. Para deixar sempre ligado, use o **Modo spoiler** em Configurações.
+
+### Seus pontos
+
+Use **Marcar ponto** para guardar um posto de espera, um avistamento ou um ponto qualquer, com nome e anotação. Arraste o marcador para mudar de lugar. Os pontos existem só no HerdScope, não no jogo.
+
+### Relógio e previsão do tempo
+
+Abaixo do mapa aparecem a data, a hora e a previsão do tempo da última gravação do jogo. No WOTH2, cada ano tem 3 dias. Na virada, os animais no último ano de vida morrem e nascem novos conforme o estado da espécie no habitat.
+
+## Caderno do rebanho
+
+![Caderno de um rebanho, com idade, condicionamento e estrelas de cada animal](img/pt-BR/caderno.webp)
+
+Abre quando você clica num rebanho. Lista os animais vivos, do mais velho ao mais novo, e os que você abateu.
+
+- **Condicionamento** (WOTH2) ou **Potencial genético** (HS3) é a qualidade genética do animal. O maior do rebanho aparece em destaque.
+- **No último ano** marca o animal que morre na virada do ano se não for abatido.
+- **Etiquetas** ajudam a planejar: **Observar**, **Deixar crescer** e **Abater**.
+
+### Símbolos ao lado das estrelas
+
+As estrelas valem só para o WOTH2. O HS3 não tem estrelas, tem medalhas.
+
+- O sinal ≈ é uma previsão do app, feita com abates seus parecidos. Ela pode errar.
+- O sinal ? indica poucos dados. A previsão melhora conforme você abate mais.
+- O sinal ✎ indica estrelas anotadas por você ou trazidas do Toybox.
+
+## Rebanhos
+
+![Lista de rebanhos de todos os mapas, com os filtros](img/pt-BR/rebanhos.webp)
+
+Todos os rebanhos do save, de todos os mapas, numa lista só. Filtre por espécie, estado no habitat, anotação ou animal no último ano, e clique numa linha para abrir o rebanho no mapa.
+
+## Histórico
+
+![Registro de abates com busca, filtros e exportação](img/pt-BR/historico.webp)
+
+A **Linha do tempo** mostra o que mudou entre uma gravação do save e a anterior: nascimentos, animais que chegaram adultos, abates e mortes por idade. O save não grava a causa da morte, então alguns animais aparecem como sem explicação.
+
+O **Registro de abates** tem busca, filtros e o botão **Exportar CSV**, que grava a lista num arquivo para o Excel.
+
+## Configurações
+
+- **Nível de usuário:** troque quando quiser.
+- **Saves:** pastas de cada jogo, quais saves acompanhar e um nome amigável para cada um.
+- **Instalação dos jogos:** de onde vem a imagem do mapa.
+- **Modo spoiler:** abre o mapa já com o que falta encontrar.
+- **Unidades:** métrico ou imperial.
+- **Idioma:** português ou inglês. Muda também as datas, os números e o arquivo CSV.
+- **Importar anotações do Toybox:** só WOTH2. Mostra uma prévia e só grava quando você confirma. Nada é apagado.
+- **Atualizações:** procura e instala versões novas do HerdScope.
+
+### Atualizar o HerdScope
+
+1. Clique em **Verificar atualizações**. Se houver versão nova, aparece o que mudou nela.
+2. Clique em **Baixar e atualizar**. O HerdScope guarda uma cópia do histórico, fecha, instala e abre de novo.
+
+Com **Procurar versão nova ao abrir**, que vem ligado, o HerdScope avisa no menu quando sai uma versão nova. Nada é instalado sem você pedir. Desligue para o app só usar a internet quando você clicar em **Verificar atualizações**.
+
+## Seus dados
+
+- O histórico, as anotações e as configurações ficam só no seu computador, na pasta mostrada no fim da tela Início.
+- O seu nome de jogador e o seu Steam ID não são guardados no histórico.
+- O HerdScope só usa a internet para procurar e baixar versões novas, na página dele no GitHub. Nenhum dado dos seus saves é enviado.
+- Desinstalar o HerdScope não apaga o histórico. Para apagar tudo, remova a pasta depois de desinstalar.
+- Para fazer uma cópia de segurança, feche o HerdScope e copie a pasta inteira.
+
+> Não envie os seus saves para outras pessoas nem os anexe em relatos de erro: eles contêm o seu Steam ID.
+
+## Perguntas frequentes
+
+### O HerdScope pode estragar o meu save?
+
+Não. Ele só abre os arquivos para leitura.
+
+### Os dados mudam enquanto eu jogo?
+
+Mudam a cada gravação do jogo, não em tempo real. O que aconteceu depois da última gravação ainda não aparece.
+
+### Apareceu o aviso de mapa ainda não suportado. E agora?
+
+O seu save tem um mapa que esta versão não mostra. Ele continua sendo guardado, e o histórico dele aparece quando uma versão nova trouxer o mapa.
+
+### As zonas não batem com o jogo
+
+Uma atualização do jogo pode mudar as zonas. Quando percebe que o jogo instalado é de outra versão, o HerdScope avisa no mapa.

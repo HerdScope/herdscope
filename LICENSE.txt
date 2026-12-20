@@ -1,0 +1,37 @@
+HERDSCOPE - END-USER LICENSE AGREEMENT
+(Portuguese version below / Versão em português abaixo)
+
+By installing or using HerdScope you agree to these terms. If you do not agree, do not install it.
+
+1. License. HerdScope is free. You may install and use it on your own computers, for personal or commercial purposes, at no cost. HerdScope is licensed, not sold: all rights not granted here remain with HerdScope.
+
+2. Restrictions. You may not sell HerdScope, distribute modified copies, or remove these terms. You may share the official download page. Do not decompile, reverse engineer or alter HerdScope, except where the law allows it despite this restriction.
+
+3. Your data. HerdScope reads your game saves without changing them and keeps its history, notes and settings only on your computer. It uses the internet only to look for and download new versions of itself, from its official page on GitHub. No data from your saves is sent.
+
+4. The games. HerdScope is an independent project. It is not made, endorsed or supported by Nine Rocks Games, THQ Nordic, Nacon or any other developer or publisher of the supported games. Game names are used only to say which games HerdScope works with, and belong to their owners. The map image and the species icons are read from the game installed on your computer and stay there. You are responsible for using HerdScope in line with the terms of the games you play.
+
+5. Third-party components. HerdScope includes open-source components under their own licenses, listed in THIRD_PARTY_NOTICES.md, installed with the app.
+
+6. No warranty. HerdScope is provided "as is", without warranty of any kind. To the extent allowed by law, HerdScope and its authors are not liable for any damage or loss arising from its use, including loss of data. Keep your own backups.
+
+7. Changes and end. These terms may change in new versions; using a new version means accepting its terms. The license ends if you break these terms; you must then uninstall HerdScope.
+
+
+HERDSCOPE - CONTRATO DE LICENÇA DE USO
+
+Ao instalar ou usar o HerdScope, você aceita estes termos. Se não aceitar, não o instale.
+
+1. Licença. O HerdScope é gratuito. Você pode instalá-lo e usá-lo nos seus computadores, para fins pessoais ou comerciais, sem custo. O HerdScope é licenciado, não vendido: todos os direitos não concedidos aqui continuam com o HerdScope.
+
+2. Restrições. Você não pode vender o HerdScope, distribuir cópias modificadas nem retirar estes termos. Pode compartilhar a página oficial de download. Não descompile, não faça engenharia reversa nem altere o HerdScope, exceto quando a lei permitir apesar desta restrição.
+
+3. Seus dados. O HerdScope lê os saves dos seus jogos sem alterá-los e guarda o histórico, as anotações e as configurações só no seu computador. Ele só usa a internet para procurar e baixar versões novas de si mesmo, na página oficial dele no GitHub. Nenhum dado dos seus saves é enviado.
+
+4. Os jogos. O HerdScope é um projeto independente. Ele não é feito, endossado nem apoiado pela Nine Rocks Games, pela THQ Nordic, pela Nacon nem por nenhum outro estúdio ou editora dos jogos suportados. Os nomes dos jogos são usados só para dizer com quais jogos o HerdScope funciona e pertencem aos seus donos. A imagem do mapa e os ícones das espécies são lidos do jogo instalado no seu computador e ficam nele. Você é responsável por usar o HerdScope de acordo com os termos dos jogos que joga.
+
+5. Componentes de terceiros. O HerdScope inclui componentes de código aberto com licenças próprias, listados em THIRD_PARTY_NOTICES.md, instalado com o app.
+
+6. Sem garantia. O HerdScope é fornecido "no estado em que se encontra", sem garantia de nenhum tipo. Na medida permitida pela lei, o HerdScope e seus autores não respondem por danos ou perdas decorrentes do uso, inclusive perda de dados. Faça as suas próprias cópias de segurança.
+
+7. Mudanças e fim. Estes termos podem mudar em versões novas; usar uma versão nova significa aceitar os termos dela. A licença termina se você descumprir estes termos; nesse caso, desinstale o HerdScope.

@@ -1,0 +1,36 @@
+# Publica os rascunhos cuja hora chegou, só se tiverem os três arquivos da versão.
+# Roda a cada 15 minutos; o GitHub pode atrasar alguns minutos. Também dá para rodar à mão.
+name: Publish scheduled releases
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish due drafts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          now=$(date -u +%s)
+          gh api "repos/$REPO/releases?per_page=30" --jq '.[] | select(.draft) | @base64' | while read -r row; do
+            release=$(echo "$row" | base64 -d)
+            tag=$(echo "$release" | jq -r .tag_name)
+            version=${tag#v}
+            when=$(echo "$release" | jq -r .body | sed -n 's/.*<!-- publish-at: \(.*\) -->.*/\1/p' | tail -1)
+            if [ -z "$when" ]; then echo "$tag: no publish-at, skipped"; continue; fi
+            if [ "$(date -u -d "$when" +%s)" -gt "$now" ]; then echo "$tag: waiting for $when"; continue; fi
+            assets=$(echo "$release" | jq -r '.assets[].name')
+            missing=""
+            for f in "HerdScope_${version}_x64-setup.exe" "HerdScope_${version}_x64-setup.exe.sig" latest.json; do
+              echo "$assets" | grep -qxF "$f" || missing="$missing $f"
+            done
+            if [ -n "$missing" ]; then echo "::error::$tag: missing files:$missing"; continue; fi
+            gh release edit "$tag" --repo "$REPO" --draft=false --latest
+            echo "$tag: published"
+          done

@@ -1,0 +1,32 @@
+name: Problem / Problema
+description: Something does not work as expected / Algo não funciona como deveria
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not attach your save files: they contain your Steam ID.**
+        **Não anexe os seus saves: eles contêm o seu Steam ID.**
+  - type: input
+    id: version
+    attributes:
+      label: HerdScope version / Versão do HerdScope
+      description: Settings > Updates / Configurações > Atualizações
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game / Jogo
+      options:
+        - Way of the Hunter 2
+        - Hunting Simulator 3
+        - Both / Os dois
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: What you did, what you expected and what you saw. Screenshots help. / O que você fez, o que esperava e o que viu. Capturas de tela ajudam.
+    validations:
+      required: true

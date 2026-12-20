@@ -1,0 +1,174 @@
+# HerdScope manual
+
+HerdScope reads the saves of your hunting games and shows maps, herds and need zones. It works with **Way of the Hunter 2** (WOTH2) and **Hunting Simulator 3** (HS3), on Windows.
+
+> HerdScope only reads the saves: it never changes the games or their files. It is an independent project, not affiliated with the studios that make the games.
+
+## Installing and getting started
+
+1. Open the HerdScope installer. Windows may warn about an unknown app; make sure the file came from the official HerdScope page before you continue.
+2. The first time the app opens, choose the language and your level. You can change both later.
+3. Play as usual. Existing saves are read right away and appear on the **Home** screen.
+
+Keep HerdScope open while you play: it reads the save a few seconds after each time the game writes it. If it is closed, it reads only the latest save when you open it, and the history is less detailed.
+
+### If your saves do not appear
+
+- Open the game and play until it saves.
+- In **Settings**, under **Saves**, check that the folder is right. Use **Choose folder…** if the game saves somewhere else, or **Add folder…** to follow more than one.
+- Check that the save is ticked in the list of saves found.
+
+## User levels
+
+The level decides how much the app shows and how much you discover and write down. Changing it never deletes notes.
+
+- **Novice**: the app shows everything the save has about each herd. You follow along and can add a note and a color.
+- **Intermediate**: shows the same and lets you adjust each animal: status, tags, favorite, notes and, in WOTH2, stars.
+- **Ranger**: the map does not tell you how many animals are in a herd or which is the best. In WOTH2 you build the notebook by hand, with members, a full sheet and a diary. HS3 does not have this notebook yet: there is only the herd note.
+
+What you write takes priority over the save. The exception is the star rating of a kill, which changes to the game's when it is higher than yours.
+
+## Home
+
+Shows a card for each save, with the date of the last import and its status:
+
+- **Up to date**: everything the game saved has been read.
+- **Waiting**: there is a new save to read.
+- **Read error**: the file could not be read. Try **Import now** after the game saves again.
+- **Not followed**: you unticked this save in the settings.
+- **Save replaced** or **Reading paused**: see below.
+
+### When the save is replaced
+
+If the save file becomes another game, a new game or an old copy, HerdScope stops reading and asks what to do:
+
+- **Clear and start over**: deletes this save's history and notes and reads the current file. A copy of the database is kept first.
+- **Do not read this save**: leaves everything as it is. Reading resumes on its own when the original save is back.
+- **Keep and continue**: for when you restored an older copy of the same game and will keep playing with it.
+
+## Dashboard
+
+![Dashboard with the population of each species in the last import](img/en/painel.webp)
+
+The **Population** tab shows the animals in the last import, by species, with males and females, and how they changed over the imports. Click a species to see only that one.
+
+The **Kills** tab shows your statistics, with filters for period, map and species:
+
+- records by species, best trophy and longest shot;
+- kills by weapon, ammo, weather, distance and time of day;
+- **All kills**, the full list.
+
+In HS3 the save also keeps each shot. That is why you see your average for each scoring item, in **Where you lose hunting points**, and the shots of each kill. Only shots that hit the animal are included.
+
+## Map
+
+![Map with herds, habitat borders and discoveries](img/en/mapa.webp)
+
+Choose the save and the map at the top of the screen. Under **Show**, turn on and off what appears: herds, zones, animals, kills, your points and the player. The **Filters**, **Panel** and **Calendar / Forecast** buttons hide parts of the screen to make the map larger.
+
+- Click a herd to see its zones and notebook.
+- Right-click a herd to open its note.
+- Use **Game filters** to turn on points of interest, region names, roads and the map fog.
+
+### Map image
+
+The image does not come with HerdScope: it is taken from the game installed on your computer and stays there. Click **Prepare map image** the first time. If the game is not found, choose its folder in **Settings**. Without the game installed, the points appear with no background.
+
+### Need zones
+
+Each herd has zones for resting, feeding and drinking, and the panel shows when the species uses each type. Times follow the game clock.
+
+- A dashed outline is a zone you have not found in the game yet.
+- In WOTH2, the size of the circle is the area of the zone.
+- In HS3, the circle marks only the center of the zone. The stronger shade is a zone the herd uses often; the lighter one is rarely visited.
+- In HS3, feeding and drinking share one active period: the animals switch between the two. The save does not say what they are doing at that moment.
+
+### What you have not found yet
+
+The map starts by showing only what you have already discovered in the game. Turn on **Not found** to see the rest. To keep it always on, use **Spoiler mode** in the settings.
+
+### Your points
+
+Use **Mark point** to save a stand, a sighting or any other point, with a name and a note. Drag the marker to move it. These points exist only in HerdScope, not in the game.
+
+### Clock and weather forecast
+
+Below the map you see the date, time and weather forecast from the last time the game saved. In WOTH2 each year has 3 days. When the year turns, animals in their last year of life die and new ones are born, depending on the state of the species in the habitat.
+
+## Herd notebook
+
+![Notebook of a herd, with the age, fitness and stars of each animal](img/en/caderno.webp)
+
+Opens when you click a herd. It lists the living animals, from oldest to youngest, and the ones you harvested.
+
+- **Fitness** (WOTH2) or **Genetic potential** (HS3) is the genetic quality of the animal. The highest in the herd is highlighted.
+- **In the last year** marks an animal that dies when the year turns if it is not harvested.
+- **Tags** help you plan: **Watch**, **Let grow** and **Harvest**.
+
+### Symbols next to the stars
+
+Stars apply only to WOTH2. HS3 has medals instead of stars.
+
+- The ≈ sign is an estimate by the app, based on similar kills of yours. It can be wrong.
+- The ? sign means there is little data. The estimate improves as you harvest more.
+- The ✎ sign means stars you wrote down or brought from Toybox.
+
+## Herds
+
+![List of herds on every map, with the filters](img/en/rebanhos.webp)
+
+Every herd in the save, on every map, in one list. Filter by species, state in the habitat, note or animal in the last year, and click a row to open the herd on the map.
+
+## History
+
+![Kill log with search, filters and export](img/en/historico.webp)
+
+The **Timeline** shows what changed between one save and the previous one: births, animals that arrived as adults, kills and deaths of old age. The save does not record the cause of death, so some animals appear as unexplained.
+
+The **Kill log** has search, filters and the **Export CSV** button, which writes the list to a file for Excel.
+
+## Settings
+
+- **User level**: change it whenever you like.
+- **Saves:** the folders of each game, which saves to follow and a friendly name for each one.
+- **Game installs**: where the map image comes from.
+- **Spoiler mode**: opens the map already showing what is left to find.
+- **Units:** metric or imperial.
+- **Language:** Portuguese or English. It also changes dates, numbers and the CSV file.
+- **Import Toybox notes**: WOTH2 only. Shows a preview and saves only when you confirm. Nothing is deleted.
+- **Updates**: finds and installs new versions of HerdScope.
+
+### Updating HerdScope
+
+1. Click **Check for updates**. If there is a new version, you see what changed in it.
+2. Click **Download and update**. HerdScope backs up your history, closes, installs and opens again.
+
+With **Look for a new version when the app opens**, which is on by default, HerdScope tells you in the menu when a new version is out. Nothing is installed unless you ask. Turn it off to have the app use the internet only when you click **Check for updates**.
+
+## Your data
+
+- The history, notes and settings stay on your computer, in the folder shown at the bottom of the Home screen.
+- Your player name and your Steam ID are not stored in the history.
+- HerdScope only uses the internet to look for and download new versions, from its page on GitHub. No data from your saves is sent.
+- Uninstalling HerdScope does not delete the history. To delete everything, remove the folder after uninstalling.
+- To make a backup, close HerdScope and copy the whole folder.
+
+> Do not send your saves to other people or attach them to bug reports: they contain your Steam ID.
+
+## Frequently asked questions
+
+### Can HerdScope damage my save?
+
+No. It only opens the files for reading.
+
+### Does the data change while I play?
+
+It changes each time the game saves, not in real time. What happened after the last save does not appear yet.
+
+### I see a notice about a map that is not supported yet. What now?
+
+Your save has a map this version does not show. It is still being stored, and its history will appear when a new version adds the map.
+
+### The zones do not match the game
+
+A game update can change the zones. When HerdScope notices that the installed game is a different version, it tells you on the map.

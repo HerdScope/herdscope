@@ -1,0 +1,22 @@
+# HerdScope changelog
+
+<!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
+
+## 1.0.0 — 2026-12-20
+
+First public version of HerdScope, for Way of the Hunter 2 and Hunting Simulator 3.
+
+### New
+
+- **General:** automatic reading of both games' saves, without ever changing them, with a history that stays on your computer.
+- **General:** every screen, date and number in English or Portuguese, following the Windows language.
+- **General:** updates from inside the app, in Settings, showing what is new before you install.
+- **General:** three user levels, from Novice, where the app shows everything, to Ranger, where you discover and take notes.
+- **General:** dashboard with the population of each species, your kills, your records and where you lose hunting points.
+- **General:** map with herds, need zones, points of interest, kills and your own points.
+- **General:** herds screen, with every herd in the save in one list with filters.
+- **General:** history of what changed between saves, and a kill log you can export to Excel.
+- **WOTH2:** a notebook for each herd, with star estimates, tags, notes and a warning for the last year of life.
+- **WOTH2:** import of notes exported from Toybox.
+- **HS3:** daily schedule of each species, worked out from sunrise and sunset on the map.
+- **HS3:** the medal of each harvested animal and how far it was from the next one.
