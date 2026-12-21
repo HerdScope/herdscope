@@ -2,6 +2,12 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.4 — 2026-12-21
+
+### Novo
+
+- **HS3:** no caderno do rebanho, com "Não encontrados" ligado, o animal abatido e ainda não recolhido sai dos membros e aparece em "Não estão mais no save" como "Abatido, não recolhido". Depois da recolha ele passa para os abatidos. O save marca o animal abatido mesmo quando você não consegue confirmar a morte no jogo.
+
 ## 1.0.3 — 2026-12-21
 
 ### Corrigido

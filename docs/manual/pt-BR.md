@@ -101,7 +101,7 @@ Abaixo do mapa aparecem a data, a hora e a previsão do tempo da última gravaç
 
 Abre quando você clica num rebanho. Mostra três listas: os membros vivos, do mais velho ao mais novo; os que não estão mais no save; e os que você abateu. Clique no título de uma lista para recolhê-la ou abri-la. A escolha vale para todos os rebanhos e continua na próxima vez que você abrir o app.
 
-A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. No Way of the Hunter 2, o animal abatido e ainda não recolhido fica nessa lista até a recolha; quando o jogo grava o abate, ele passa para os abatidos.
+A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. O animal abatido e ainda não recolhido fica nessa lista até a recolha; quando o jogo grava o abate, ele passa para os abatidos. No Hunting Simulator 3, ele aparece com o motivo "Abatido, não recolhido" e já sai dos membros; se o jogo apagar a carcaça antes da recolha, ele continua na lista como "Sem abate registrado". Se o jogo não gravar o save entre o tiro e a recolha, o animal vai direto para os abatidos.
 
 - **Condicionamento** (WOTH2) ou **Potencial genético** (HS3) é a qualidade genética do animal. O maior do rebanho aparece em destaque.
 - **No último ano** marca o animal que morre na virada do ano se não for abatido.

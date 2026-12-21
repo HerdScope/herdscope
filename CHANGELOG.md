@@ -2,6 +2,12 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.4 — 2026-12-21
+
+### New
+
+- **HS3:** in the herd notebook, with "Not found" on, an animal you shot but have not harvested yet leaves the members and shows in "No longer in the save" as "Shot, not harvested yet". After the harvest it moves to the harvested list. The save marks the shot animal even when you cannot confirm the kill in the game.
+
 ## 1.0.3 — 2026-12-21
 
 ### Fixed
