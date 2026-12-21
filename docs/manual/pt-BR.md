@@ -117,7 +117,9 @@ As estrelas valem só para o WOTH2. O HS3 não tem estrelas, tem medalhas.
 
 ![Lista de rebanhos de todos os mapas, com os filtros](img/pt-BR/rebanhos.webp)
 
-Todos os rebanhos do save, de todos os mapas, numa lista só. Filtre por espécie, estado no habitat, anotação ou animal no último ano, e clique numa linha para abrir o rebanho no mapa.
+Todos os rebanhos do save, de todos os mapas, numa lista só. Filtre por espécie, estado no habitat, anotação ou animal no último ano.
+
+Clique no animal (ou em qualquer ponto da linha) para ir direto ao mapa: ele abre no mapa certo, centralizado na posição do rebanho, com o rebanho selecionado e o caderno aberto ao lado. O mesmo vale para os animais solitários. Ao voltar para **Rebanhos**, a lista continua com os mesmos filtros, ordem e página.
 
 ## Histórico
 
@@ -144,6 +146,15 @@ O **Registro de abates** tem busca, filtros e o botão **Exportar CSV**, que gra
 2. Clique em **Baixar e atualizar**. O HerdScope guarda uma cópia do histórico, fecha, instala e abre de novo.
 
 Com **Procurar versão nova ao abrir**, que vem ligado, o HerdScope avisa no menu quando sai uma versão nova. Nada é instalado sem você pedir. Desligue para o app só usar a internet quando você clicar em **Verificar atualizações**.
+
+## Apoiar o projeto
+
+O HerdScope é gratuito e completo para todos. Se quiser apoiar, abra **Apoiar o projeto** no menu ou no fim da tela Início:
+
+- Pix, para quem está no Brasil: use o QR Code ou o **Pix copia e cola** no app do banco e escolha o valor.
+- PayPal, de qualquer país: **Doar pelo PayPal** abre a página no seu navegador.
+
+Depois de doar, mande o comprovante para o e-mail mostrado na tela, dizendo se quer aparecer nos créditos e com qual nome. Você recebe um código de apoiador por e-mail: cole em **Código de apoiador** e clique em **Confirmar código**. O selo de apoiador aparece no app, e o seu nome entra nos créditos a partir da versão seguinte. O código é conferido no seu computador, sem internet.
 
 ## Seus dados
 

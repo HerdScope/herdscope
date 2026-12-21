@@ -2,6 +2,17 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.1 — 2026-12-20
+
+### New
+
+- **General:** Support the project screen, with donations by Pix or PayPal. The app stays complete for everyone; donors get a supporter code by email, which shows a badge in the app and can put their name in the credits.
+
+### Improved
+
+- **General:** the manual explains that clicking an animal on the Herds screen takes you straight to the herd's position on the map.
+- **General:** the bottom of the Home screen no longer shows an app "edition", which does not exist: there is a single HerdScope, complete for everyone.
+
 ## 1.0.0 — 2026-12-20
 
 First public version of HerdScope, for Way of the Hunter 2 and Hunting Simulator 3.

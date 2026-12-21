@@ -117,7 +117,9 @@ Stars apply only to WOTH2. HS3 has medals instead of stars.
 
 ![List of herds on every map, with the filters](img/en/rebanhos.webp)
 
-Every herd in the save, on every map, in one list. Filter by species, state in the habitat, note or animal in the last year, and click a row to open the herd on the map.
+Every herd in the save, on every map, in one list. Filter by species, state in the habitat, note or animal in the last year.
+
+Click the animal (or anywhere on the row) to go straight to the map: it opens on the right map, centered on the herd's position, with the herd selected and its notebook open at the side. The same works for lone animals. When you go back to **Herds**, the list keeps the same filters, order and page.
 
 ## History
 
@@ -144,6 +146,15 @@ The **Kill log** has search, filters and the **Export CSV** button, which writes
 2. Click **Download and update**. HerdScope backs up your history, closes, installs and opens again.
 
 With **Look for a new version when the app opens**, which is on by default, HerdScope tells you in the menu when a new version is out. Nothing is installed unless you ask. Turn it off to have the app use the internet only when you click **Check for updates**.
+
+## Support the project
+
+HerdScope is free and complete for everyone. If you want to support it, open **Support the project** in the menu or at the bottom of the Home screen:
+
+- Pix, for people in Brazil: use the QR code or the **Pix copy and paste code** in your bank app and choose the amount.
+- PayPal, from any country: **Donate with PayPal** opens the page in your browser.
+
+After donating, send the receipt to the email shown on the screen, saying whether you want to appear in the credits and with which name. You will get a supporter code by email: paste it into **Supporter code** and click **Confirm code**. The supporter badge appears in the app, and your name goes into the credits from the next version on. The code is checked on your computer, without internet.
 
 ## Your data
 

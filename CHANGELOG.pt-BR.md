@@ -2,6 +2,17 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.1 — 2026-12-20
+
+### Novo
+
+- **Geral:** tela Apoiar o projeto, com doação por Pix ou PayPal. O app continua completo para todos; quem doa recebe por e-mail um código de apoiador, que mostra um selo no app e pode pôr o nome nos créditos.
+
+### Melhorado
+
+- **Geral:** o manual explica que clicar num animal da tela Rebanhos leva direto à posição do rebanho no mapa.
+- **Geral:** o fim da tela Início não mostra mais a "edição" do app, que não existe: o HerdScope é um só, completo para todos.
+
 ## 1.0.0 — 2026-12-20
 
 Primeira versão pública do HerdScope, para Way of the Hunter 2 e Hunting Simulator 3.
