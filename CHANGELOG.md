@@ -2,6 +2,21 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.2 — 2026-12-21
+
+### New
+
+- **General:** in the herd notebook, with "Not found" on, the "No longer in the save" list also shows animals without notes that left the herd with no harvest recorded (up to 10, most recent first), with the reason and when. In Way of the Hunter 2, an animal you shot but have not harvested yet stays in this list until you harvest it, then moves to the harvested list.
+
+### Improved
+
+- **General:** the herd notebook lists (members, no longer in the save, and harvested) collapse with a click on the title, and the choice is kept.
+- **General:** in the notebook, the list of animals no longer in the save sits between the members and the harvested.
+
+### Fixed
+
+- **WOTH2:** the weather forecast shows when the weather changes in hours and minutes and at the game time (for example, "+1 h 17 · 09:58"). The hour used to be rounded, so the change seemed to come earlier or later than the game shows.
+
 ## 1.0.1 — 2026-12-20
 
 ### New

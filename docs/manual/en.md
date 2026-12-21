@@ -93,13 +93,15 @@ Use **Mark point** to save a stand, a sighting or any other point, with a name a
 
 ### Clock and weather forecast
 
-Below the map you see the date, time and weather forecast from the last time the game saved. In WOTH2 each year has 3 days. When the year turns, animals in their last year of life die and new ones are born, depending on the state of the species in the habitat.
+Below the map you see the date, time and weather forecast from the last time the game saved. In WOTH2, each weather change shows how long until it happens, in hours and minutes, and the game time when it happens; the game shows the weather every 2 hours, so a change can fall between two of its lines. In WOTH2 each year has 3 days. When the year turns, animals in their last year of life die and new ones are born, depending on the state of the species in the habitat.
 
 ## Herd notebook
 
 ![Notebook of a herd, with the age, fitness and stars of each animal](img/en/caderno.webp)
 
-Opens when you click a herd. It lists the living animals, from oldest to youngest, and the ones you harvested.
+Opens when you click a herd. It shows three lists: the living members, from oldest to youngest; the ones no longer in the save; and the ones you harvested. Click a list's title to collapse or open it. The choice applies to every herd and is kept the next time you open the app.
+
+The "No longer in the save" list shows the animals you wrote down that left the save. With "Not found" on, it also shows animals without notes that left the herd with no harvest recorded, up to 10, most recent first, with the reason and the save in which it showed up. In Way of the Hunter 2, an animal you shot but have not harvested yet stays in this list until you harvest it; once the game records the harvest, it moves to the harvested list.
 
 - **Fitness** (WOTH2) or **Genetic potential** (HS3) is the genetic quality of the animal. The highest in the herd is highlighted.
 - **In the last year** marks an animal that dies when the year turns if it is not harvested.

@@ -2,6 +2,21 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.2 — 2026-12-21
+
+### Novo
+
+- **Geral:** no caderno do rebanho, com "Não encontrados" ligado, a lista "Não estão mais no save" mostra também os animais sem anotação que saíram do rebanho sem abate registrado (até 10, do mais recente para o mais antigo), com o motivo e quando. No Way of the Hunter 2, o animal abatido e ainda não recolhido fica nessa lista até a recolha e depois passa para os abatidos.
+
+### Melhorado
+
+- **Geral:** as listas do caderno do rebanho (membros, os que não estão mais no save e abatidos) recolhem com um clique no título, e a escolha fica guardada.
+- **Geral:** no caderno, a lista dos que não estão mais no save vem entre os membros e os abatidos.
+
+### Corrigido
+
+- **WOTH2:** a previsão do tempo mostra quando o clima muda em horas e minutos e na hora do jogo (por exemplo, "+1 h 17 · 09:58"). Antes a hora era arredondada, e a mudança parecia vir antes ou depois do que o jogo mostra.
+
 ## 1.0.1 — 2026-12-20
 
 ### Novo

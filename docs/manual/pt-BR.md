@@ -93,13 +93,15 @@ Use **Marcar ponto** para guardar um posto de espera, um avistamento ou um ponto
 
 ### Relógio e previsão do tempo
 
-Abaixo do mapa aparecem a data, a hora e a previsão do tempo da última gravação do jogo. No WOTH2, cada ano tem 3 dias. Na virada, os animais no último ano de vida morrem e nascem novos conforme o estado da espécie no habitat.
+Abaixo do mapa aparecem a data, a hora e a previsão do tempo da última gravação do jogo. No WOTH2, cada mudança do clima mostra quanto falta, em horas e minutos, e a hora do jogo em que ela acontece; o jogo mostra o clima de 2 em 2 horas, então a mudança pode cair entre duas linhas dele. No WOTH2, cada ano tem 3 dias. Na virada, os animais no último ano de vida morrem e nascem novos conforme o estado da espécie no habitat.
 
 ## Caderno do rebanho
 
 ![Caderno de um rebanho, com idade, condicionamento e estrelas de cada animal](img/pt-BR/caderno.webp)
 
-Abre quando você clica num rebanho. Lista os animais vivos, do mais velho ao mais novo, e os que você abateu.
+Abre quando você clica num rebanho. Mostra três listas: os membros vivos, do mais velho ao mais novo; os que não estão mais no save; e os que você abateu. Clique no título de uma lista para recolhê-la ou abri-la. A escolha vale para todos os rebanhos e continua na próxima vez que você abrir o app.
+
+A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. No Way of the Hunter 2, o animal abatido e ainda não recolhido fica nessa lista até a recolha; quando o jogo grava o abate, ele passa para os abatidos.
 
 - **Condicionamento** (WOTH2) ou **Potencial genético** (HS3) é a qualidade genética do animal. O maior do rebanho aparece em destaque.
 - **No último ano** marca o animal que morre na virada do ano se não for abatido.
