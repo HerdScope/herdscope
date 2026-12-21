@@ -49,5 +49,5 @@ your save files**: they contain your Steam ID.
 HerdScope is free to use under the terms in [LICENSE.txt](LICENSE.txt). The source code is not
 public. Third-party components are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-HerdScope is an independent project, not affiliated with or endorsed by the developers or publishers
-of the supported games. Game names belong to their owners.
+HerdScope is an independent project, created by a fan of the franchises, not affiliated with or
+endorsed by the developers or publishers of the supported games. Game names belong to their owners.

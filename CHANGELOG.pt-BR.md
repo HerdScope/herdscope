@@ -2,6 +2,12 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.3 — 2026-12-21
+
+### Corrigido
+
+- **HS3:** os dados do mapa (pontos e zonas) agora são da versão atual do jogo, e o aviso "algumas zonas podem ter mudado" deixa de aparecer. As zonas não mudaram na atualização do jogo.
+
 ## 1.0.2 — 2026-12-21
 
 ### Novo

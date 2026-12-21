@@ -50,5 +50,5 @@ seus saves**: eles contêm o seu Steam ID.
 O HerdScope é gratuito, nos termos de [LICENSE.txt](LICENSE.txt). O código-fonte não é público. Os
 componentes de terceiros estão em [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-O HerdScope é um projeto independente, sem vínculo com os estúdios e editoras dos jogos suportados e
-sem endosso deles. Os nomes dos jogos pertencem aos seus donos.
+O HerdScope é um projeto independente, idealizado por um fã das franquias, sem vínculo com os estúdios
+e editoras dos jogos suportados e sem endosso deles. Os nomes dos jogos pertencem aos seus donos.
