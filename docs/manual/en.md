@@ -24,7 +24,7 @@ The level decides how much the app shows and how much you discover and write dow
 
 - **Novice**: the app shows everything the save has about each herd. You follow along and can add a note and a color.
 - **Intermediate**: shows the same and lets you adjust each animal: status, tags, favorite, notes and, in WOTH2, stars.
-- **Ranger**: the map does not tell you how many animals are in a herd or which is the best. In WOTH2 you build the notebook by hand, with members, a full sheet and a diary. HS3 does not have this notebook yet: there is only the herd note.
+- **Ranger**: the map does not tell you how many animals are in a herd or which is the best. In WOTH2 you build the notebook by hand, with members, a full sheet and a diary; the animals you already wrote down or checked in Intermediate show up as members. HS3 does not have this notebook yet: there is only the herd note.
 
 What you write takes priority over the save. The exception is the star rating of a kill, which changes to the game's when it is higher than yours.
 
@@ -69,6 +69,7 @@ Choose the save and the map at the top of the screen. Under **Show**, turn on an
 - Click a herd to see its zones and notebook.
 - Right-click a herd to open its note.
 - Use **Game filters** to turn on points of interest, region names, roads and the map fog.
+- Click **Me** to move the map to where you are. It is the position in the last save, not in real time.
 
 ### Map image
 
@@ -107,6 +108,21 @@ The "No longer in the save" list shows the animals you wrote down that left the 
 - **In the last year** marks an animal that dies when the year turns if it is not harvested.
 - **Tags** help you plan: **Watch**, **Let grow** and **Harvest**.
 
+### Checking the animals each year
+
+The ✓ column in the notebook marks the animals you have already seen in this game year, so you know which ones you still have to look for. It is available in Intermediate, in both games, and in Ranger, in WOTH2.
+
+- Tick the box next to the animal. In WOTH2, setting the stars also ticks it.
+- When the year turns on that map, every box is cleared and a new round starts. In HS3, the animals' year also lasts 72 game hours.
+- The herd panel and the herd list show how many have been checked. In Ranger, the count is out of the members you wrote down.
+- The "Still to check" filter, on the map and on the **Herds** screen, leaves only the herds with animals to check.
+
+### Ranger notebook
+
+- On a member's sheet, choose the animal under "Linked save animal": the app fills in sex, age, fitness and age class with what the save tells. The rest is up to you.
+- The list shows the current age and fitness of the linked animal.
+- When the save confirms the harvest, the member leaves the list and stays only among the harvested ones. Your note is kept and opens when you click the harvested animal.
+
 ### Symbols next to the stars
 
 Stars apply only to WOTH2. HS3 has medals instead of stars.
@@ -119,7 +135,7 @@ Stars apply only to WOTH2. HS3 has medals instead of stars.
 
 ![List of herds on every map, with the filters](img/en/rebanhos.webp)
 
-Every herd in the save, on every map, in one list. Filter by species, state in the habitat, note or animal in the last year.
+Every herd in the save, on every map, in one list. Filter by species, state in the habitat, note, animal in the last year or animals still to check.
 
 Click the animal (or anywhere on the row) to go straight to the map: it opens on the right map, centered on the herd's position, with the herd selected and its notebook open at the side. The same works for lone animals. When you go back to **Herds**, the list keeps the same filters, order and page.
 

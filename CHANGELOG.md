@@ -2,6 +2,27 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.5 — 2026-12-22
+
+### New
+
+- **General:** a ✓ "Checked this year" column in the herd notebook, to mark the animals you have already seen in the game year. Setting the stars also ticks it, and when the year turns every mark is cleared for a new round. Available in Intermediate (both games) and in Ranger (Way of the Hunter 2).
+- **General:** a "Still to check" filter on the map and on the Herds screen, with the number of animals checked in each herd.
+- **General:** "Gildão Hunter" is the first supporter in the credits of the Support the project screen. Thank you!
+- **WOTH2:** in Ranger, when you choose an animal from the save, the sheet is filled in with its sex, age, fitness and age class.
+- **General:** a "Me" button on the map, which takes you to where you are (position in the last save).
+
+### Improved
+
+- **WOTH2:** in Ranger, the animals you already wrote down at another level show up as herd members, with a letter and their current age and fitness.
+- **WOTH2:** in Ranger, when the save confirms the harvest, the member leaves the list of noted animals and stays only among the harvested ones. The note is kept.
+- **WOTH2:** an animal's sheet opens at the top of the panel, with no need to scroll, and the list of animals from the save goes from oldest to youngest and, at the same age, from highest to lowest fitness.
+- **General:** the supporter credits are now numbered.
+
+### Fixed
+
+- **WOTH2:** the colors of main (yellow) and secondary (orange) roads were swapped compared with the game map.
+
 ## 1.0.4 — 2026-12-21
 
 ### New

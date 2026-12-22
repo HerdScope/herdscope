@@ -2,6 +2,27 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.5 — 2026-12-22
+
+### Novo
+
+- **Geral:** coluna ✓ "Verificado neste ano" no caderno do rebanho, para marcar os animais que você já viu no ano do jogo. Dar as estrelas também marca, e na virada do ano todas as marcas são limpas para uma nova rodada. Vale no Intermediário (os dois jogos) e no Guarda Florestal (Way of the Hunter 2).
+- **Geral:** filtro "Falta verificar" no mapa e na tela Rebanhos, com a conta de verificados de cada rebanho.
+- **Geral:** "Gildão Hunter" é o primeiro apoiador nos créditos da tela Apoiar o projeto. Obrigado!
+- **WOTH2:** no Guarda Florestal, ao escolher um animal do save, a ficha é preenchida com sexo, idade, condicionamento e classe de idade.
+- **Geral:** botão "Eu" no mapa, que leva até onde você está (posição do último save).
+
+### Melhorado
+
+- **WOTH2:** no Guarda Florestal, os animais que você já anotou em outro nível aparecem como membros do rebanho, com letra e com a idade e o condicionamento de agora.
+- **WOTH2:** no Guarda Florestal, quando o save confirma o abate, o membro sai da lista de anotados e fica só entre os abatidos. A anotação continua guardada.
+- **WOTH2:** a ficha de um animal abre no começo do painel, sem precisar rolar, e a lista de animais do save vai do mais velho para o mais novo e, na mesma idade, do maior condicionamento para o menor.
+- **Geral:** os créditos dos apoiadores agora são numerados.
+
+### Corrigido
+
+- **WOTH2:** as cores das estradas principal (amarela) e secundária (laranja) estavam trocadas em relação ao mapa do jogo.
+
 ## 1.0.4 — 2026-12-21
 
 ### Novo

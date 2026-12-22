@@ -24,7 +24,7 @@ O nível decide quanto o app mostra e quanto você descobre e anota. Trocar de n
 
 - **Novato:** o app mostra tudo o que o save traz sobre cada rebanho. Você acompanha e pode pôr nota e cor.
 - **Intermediário:** mostra o mesmo e deixa você ajustar cada animal: situação, etiquetas, favorito, notas e, no WOTH2, estrelas.
-- **Guarda Florestal:** o mapa não diz quantos animais há no rebanho nem qual é o melhor. No WOTH2, você monta o caderno à mão, com membros, ficha e diário. No HS3, esse caderno ainda não existe: há só a nota do rebanho.
+- **Guarda Florestal:** o mapa não diz quantos animais há no rebanho nem qual é o melhor. No WOTH2, você monta o caderno à mão, com membros, ficha e diário; os animais que você já anotou ou verificou no Intermediário entram como membros. No HS3, esse caderno ainda não existe: há só a nota do rebanho.
 
 O que você anotar vale mais do que o save. A exceção são as estrelas de um abate, que passam a ser as do jogo quando forem mais do que as suas.
 
@@ -69,6 +69,7 @@ Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que 
 - Clique num rebanho para ver as zonas e o caderno dele.
 - Clique num rebanho com o botão direito para abrir a anotação.
 - Use **Filtros do jogo** para ligar os pontos de interesse, os nomes das regiões, as estradas e a névoa do mapa.
+- Clique em **Eu** para levar o mapa até onde você está. É a posição do último save, não em tempo real.
 
 ### Imagem do mapa
 
@@ -107,6 +108,21 @@ A lista "Não estão mais no save" mostra os animais anotados que sumiram do sav
 - **No último ano** marca o animal que morre na virada do ano se não for abatido.
 - **Etiquetas** ajudam a planejar: **Observar**, **Deixar crescer** e **Abater**.
 
+### Verificar os animais de cada ano
+
+A coluna ✓ do caderno marca os animais que você já viu neste ano do jogo, para saber quais ainda faltam procurar. Ela existe no Intermediário, nos dois jogos, e no Guarda Florestal, no WOTH2.
+
+- Marque a caixa ao lado do animal. No WOTH2, dar as estrelas também marca.
+- Quando o ano vira naquele mapa, todas as caixas ficam vazias e começa uma nova rodada. No HS3, o ano dos animais também dura 72 horas de jogo.
+- O painel do rebanho e a lista de rebanhos mostram quantos já foram verificados. No Guarda Florestal, a conta é sobre os membros que você anotou.
+- O filtro "Falta verificar", no mapa e na tela **Rebanhos**, deixa só os rebanhos com animais por verificar.
+
+### Caderno do Guarda Florestal
+
+- Na ficha de um membro, escolha o animal em "Animal do save ligado": o app preenche sexo, idade, condicionamento e classe de idade com o que o save informa. O resto continua com você.
+- A lista mostra a idade e o condicionamento de agora do animal ligado.
+- Quando o save confirma o abate, o membro sai da lista e fica só entre os abatidos. A sua anotação continua guardada e abre com um clique no abatido.
+
 ### Símbolos ao lado das estrelas
 
 As estrelas valem só para o WOTH2. O HS3 não tem estrelas, tem medalhas.
@@ -119,7 +135,7 @@ As estrelas valem só para o WOTH2. O HS3 não tem estrelas, tem medalhas.
 
 ![Lista de rebanhos de todos os mapas, com os filtros](img/pt-BR/rebanhos.webp)
 
-Todos os rebanhos do save, de todos os mapas, numa lista só. Filtre por espécie, estado no habitat, anotação ou animal no último ano.
+Todos os rebanhos do save, de todos os mapas, numa lista só. Filtre por espécie, estado no habitat, anotação, animal no último ano ou animais que ainda falta verificar.
 
 Clique no animal (ou em qualquer ponto da linha) para ir direto ao mapa: ele abre no mapa certo, centralizado na posição do rebanho, com o rebanho selecionado e o caderno aberto ao lado. O mesmo vale para os animais solitários. Ao voltar para **Rebanhos**, a lista continua com os mesmos filtros, ordem e página.
 
