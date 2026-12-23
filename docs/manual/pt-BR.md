@@ -46,7 +46,7 @@ Se o arquivo do save virar outro jogo, um jogo novo ou uma cópia antiga, o Herd
 - **Não ler este save:** mantém tudo como está. A leitura volta sozinha quando o save original voltar.
 - **Manter e continuar:** aparece quando o arquivo é uma cópia mais antiga do mesmo jogo (por exemplo, depois de escolher uma versão na Steam Cloud). Use se você vai seguir jogando com ela. O histórico fica.
 
-No HS3, o jogo guarda um número limitado de abates e descarta alguns quando entram outros. Isso não conta como troca: enquanto o save for do mesmo jogo, o HerdScope continua lendo e mantém no histórico os abates que já conhecia.
+No HS3, o jogo guarda até 500 abates por mapa e descarta os mais antigos quando entram outros (os empalhados ficam). Isso não conta como troca: enquanto o save for do mesmo jogo, o HerdScope continua lendo e mantém no histórico os abates que já conhecia.
 
 ## Painel
 
@@ -109,6 +109,8 @@ A lista "Não estão mais no save" mostra os animais anotados que sumiram do sav
 - **Condicionamento** (WOTH2) ou **Potencial genético** (HS3) é a qualidade genética do animal. O maior do rebanho aparece em destaque.
 - **Maior troféu** é o maior número de estrelas anotado entre os animais vivos do rebanho. É o mesmo do selo ★ no mapa. Quem foi abatido ou saiu do save não conta.
 - **No último ano**, com uma caveira, marca o animal que está perto de morrer de velhice. No WOTH2, ele morre na virada do ano. No HS3, cada animal tem a sua própria duração de vida e morre no dia em que a alcança, em até um ano (72 horas do jogo): um animal mais velho pode viver mais do que outro mais novo do mesmo bando.
+- **Licença** (HS3) mostra um escudo com o verificado verde quando você tem licença para a espécie naquele mapa, e com o X vermelho quando não tem mais. A licença se esgota com o uso e precisa ser comprada de novo no jogo. Vale o que estava na última gravação.
+- A pelagem rara dos abatidos aparece sempre. A dos animais vivos só aparece com **Não encontrados** ligado, para não estragar a surpresa.
 - **Etiquetas** ajudam a planejar: **Observar**, **Deixar crescer** e **Abater**.
 
 ### Verificar os animais de cada ano
@@ -138,7 +140,14 @@ As estrelas valem só para o WOTH2. O HS3 não tem estrelas, tem medalhas.
 
 ![Lista de rebanhos de todos os mapas, com os filtros](img/pt-BR/rebanhos.webp)
 
-Todos os rebanhos do save, de todos os mapas, numa lista só. Filtre por espécie, estado no habitat, anotação, animal no último ano ou animais que ainda falta verificar.
+Todos os rebanhos do save, de todos os mapas, numa lista só. Filtre por espécie, estado no habitat, anotação, indicador, animal no último ano ou animais que ainda falta verificar.
+
+A coluna **Indicador** resume a qualidade dos animais vivos do rebanho:
+
+- No WOTH2: ▲ quando algum animal tem 4 ou 5 estrelas; ▼ quando todos têm menos de 3. O sinal ≈ avisa que a seta vem da previsão do app, que pode errar. Fica sem seta quando o melhor tem 3 estrelas, quando a previsão não decide ou quando há um jovem que ainda pode virar um bom troféu.
+- No HS3: ▲ quando algum animal tem potencial genético Alto ou Muito alto; ▼ quando todos são de Médio para baixo.
+
+No nível Guarda Florestal, a coluna não aparece.
 
 Clique no animal (ou em qualquer ponto da linha) para ir direto ao mapa: ele abre no mapa certo, centralizado na posição do rebanho, com o rebanho selecionado e o caderno aberto ao lado. O mesmo vale para os animais solitários. Ao voltar para **Rebanhos**, a lista continua com os mesmos filtros, ordem e página.
 

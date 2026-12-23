@@ -2,6 +2,24 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.9 — 2026-12-23
+
+### New
+
+- **WOTH2:** the Herds screen has a new Indicator column, with a filter: ▲ when at least one living animal has 4 or 5 stars and ▼ when all have fewer than 3. The ≈ sign means it is the app's estimate.
+- **HS3:** the same Indicator column: ▲ when at least one living animal has High or Very high genetic potential and ▼ when all are Medium or lower.
+- **HS3:** the herd panel shows whether you have a license for the species on that map: a shield with a green check or, when it has run out, with a red X.
+
+### Improved
+
+- **General:** the note that rare coats of living animals only show with "Not found" on is now at the top of the notebook.
+
+### Fixed
+
+- **General:** the "database is locked" read error, which could show up right after updating the app if the game saved while the history was being checked.
+- **HS3:** some albino, melanistic and piebald animals showed without their coat, even with "Not found" on.
+- **HS3:** a rare-coated animal that was shot but not harvested yet stayed among the living members of the herd.
+
 ## 1.0.8 — 2026-12-23
 
 ### Fixed

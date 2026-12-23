@@ -46,7 +46,7 @@ If the save file becomes another game, a new game or an old copy, HerdScope stop
 - **Do not read this save**: leaves everything as it is. Reading resumes on its own when the original save is back.
 - **Keep and continue**: shown when the file is an older copy of the same game (for example, after choosing a version in Steam Cloud). Use it if you will keep playing with that copy. The history stays.
 
-In HS3, the game keeps a limited number of kills and drops some when new ones come in. That does not count as a replaced save: as long as the save is from the same game, HerdScope keeps reading and keeps in the history the kills it already knew.
+In HS3, the game keeps up to 500 kills per map and drops the oldest when new ones come in (the taxidermied ones stay). That does not count as a replaced save: as long as the save is from the same game, HerdScope keeps reading and keeps in the history the kills it already knew.
 
 ## Dashboard
 
@@ -109,6 +109,8 @@ The "No longer in the save" list shows the animals you wrote down that left the 
 - **Fitness** (WOTH2) or **Genetic potential** (HS3) is the genetic quality of the animal. The highest in the herd is highlighted.
 - **Best trophy** is the highest number of stars written down among the living animals of the herd. It is the same as the ★ badge on the map. Animals harvested or gone from the save do not count.
 - **In the last year**, with a skull, marks an animal that is close to dying of old age. In WOTH2, it dies when the year turns. In HS3, each animal has its own lifespan and dies on the day it reaches it, within one year (72 game hours): an older animal can outlive a younger one in the same herd.
+- **License** (HS3) shows a shield with a green check when you have a license for the species on that map, and with a red X when you have none left. A license runs out with use and has to be bought again in the game. It reflects the last game save.
+- The rare coat always shows for harvested animals. For living animals it only shows with **Not found** on, so the surprise is not spoiled.
 - **Tags** help you plan: **Watch**, **Let grow** and **Harvest**.
 
 ### Checking the animals each year
@@ -138,7 +140,14 @@ Stars apply only to WOTH2. HS3 has medals instead of stars.
 
 ![List of herds on every map, with the filters](img/en/rebanhos.webp)
 
-Every herd in the save, on every map, in one list. Filter by species, state in the habitat, note, animal in the last year or animals still to check.
+Every herd in the save, on every map, in one list. Filter by species, state in the habitat, note, indicator, animal in the last year or animals still to check.
+
+The **Indicator** column sums up the quality of the living animals in the herd:
+
+- In WOTH2: ▲ when at least one animal has 4 or 5 stars; ▼ when all have fewer than 3. The ≈ sign means the arrow comes from the app's estimate, which can be wrong. There is no arrow when the best has 3 stars, when the estimate is not clear or when a young animal may still become a good trophy.
+- In HS3: ▲ when at least one animal has High or Very high genetic potential; ▼ when all are Medium or lower.
+
+At the Ranger level, the column is not shown.
 
 Click the animal (or anywhere on the row) to go straight to the map: it opens on the right map, centered on the herd's position, with the herd selected and its notebook open at the side. The same works for lone animals. When you go back to **Herds**, the list keeps the same filters, order and page.
 

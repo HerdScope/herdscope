@@ -2,6 +2,24 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.9 — 2026-12-23
+
+### Novo
+
+- **WOTH2:** a tela Rebanhos ganhou a coluna Indicador, com filtro: ▲ quando algum animal vivo tem 4 ou 5 estrelas e ▼ quando todos têm menos de 3. O sinal ≈ avisa que é previsão do app.
+- **HS3:** a mesma coluna Indicador: ▲ quando algum animal vivo tem potencial genético Alto ou Muito alto e ▼ quando todos são de Médio para baixo.
+- **HS3:** o painel do rebanho mostra se você tem licença para a espécie naquele mapa: escudo com o verificado verde ou, quando ela acabou, com o X vermelho.
+
+### Melhorado
+
+- **Geral:** o aviso de que a pelagem rara dos animais vivos só aparece com "Não encontrados" ligado agora fica no alto do caderno.
+
+### Corrigido
+
+- **Geral:** o aviso "Erro na leitura: database is locked", que podia aparecer logo depois de atualizar o app, quando o jogo gravava enquanto o histórico era conferido.
+- **HS3:** alguns animais albinos, melânicos e malhados apareciam sem a pelagem, mesmo com "Não encontrados" ligado.
+- **HS3:** o animal de pelagem rara abatido e ainda não recolhido continuava entre os membros vivos do rebanho.
+
 ## 1.0.8 — 2026-12-23
 
 ### Corrigido
