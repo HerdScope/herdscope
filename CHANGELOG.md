@@ -2,6 +2,16 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.7 — 2026-12-23
+
+### Improved
+
+- **HS3:** when the save is from the same game but has other kills (for example, because of Steam Cloud), the notice also offers "Keep and continue", which does not delete the history.
+
+### Fixed
+
+- **HS3:** players with many kills could see the "this does not look like the same save" notice without having changed saves. The game keeps a limited number of kills per map and drops the oldest ones; the app now keeps reading and keeps those kills in the history. If you chose "Do not read this save", reading resumes on its own.
+
 ## 1.0.6 — 2026-12-22
 
 ### Improved

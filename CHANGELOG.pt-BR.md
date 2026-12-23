@@ -2,6 +2,16 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.7 — 2026-12-23
+
+### Melhorado
+
+- **HS3:** quando o save é do mesmo jogo, mas tem outros abates (por exemplo, por causa da Steam Cloud), o aviso também oferece "Manter e continuar", que não apaga o histórico.
+
+### Corrigido
+
+- **HS3:** quem tem muitos abates podia ver o aviso "este não parece o mesmo save" sem ter trocado de save. O jogo guarda um número limitado de abates por mapa e descarta os mais antigos; agora o app continua lendo e mantém esses abates no histórico. Se você escolheu "Não ler este save", a leitura volta sozinha.
+
 ## 1.0.6 — 2026-12-22
 
 ### Melhorado
