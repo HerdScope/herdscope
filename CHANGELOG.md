@@ -2,6 +2,20 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.6 — 2026-12-22
+
+### Improved
+
+- **WOTH2:** the best trophy of a herd, in the panel and on the map, counts only living animals. Animals harvested or gone from the save no longer count.
+- **WOTH2:** on the map, the star badge sits right next to the herd icon.
+- **General:** an animal in its last year of life shows the same skull on the map, in the notebook and in the lists.
+
+### Fixed
+
+- **HS3:** the last-year-of-life mark now follows only each animal's own lifespan, as the game does. It used to look at the species' maximum age too and missed animals that were about to die.
+- **HS3:** in the "No longer in the save" list, an animal that died of old age still appears, now with the reason "In the last year of life". It used to show as "Shot, not harvested yet".
+- **WOTH2:** in the herd panel, the ✓ column could stick out and create a scroll bar at the bottom.
+
 ## 1.0.5 — 2026-12-22
 
 ### New

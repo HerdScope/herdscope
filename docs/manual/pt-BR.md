@@ -105,7 +105,8 @@ Abre quando você clica num rebanho. Mostra três listas: os membros vivos, do m
 A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. O animal abatido e ainda não recolhido fica nessa lista até a recolha; quando o jogo grava o abate, ele passa para os abatidos. No Hunting Simulator 3, ele aparece com o motivo "Abatido, não recolhido" e já sai dos membros; se o jogo apagar a carcaça antes da recolha, ele continua na lista como "Sem abate registrado". Se o jogo não gravar o save entre o tiro e a recolha, o animal vai direto para os abatidos.
 
 - **Condicionamento** (WOTH2) ou **Potencial genético** (HS3) é a qualidade genética do animal. O maior do rebanho aparece em destaque.
-- **No último ano** marca o animal que morre na virada do ano se não for abatido.
+- **Maior troféu** é o maior número de estrelas anotado entre os animais vivos do rebanho. É o mesmo do selo ★ no mapa. Quem foi abatido ou saiu do save não conta.
+- **No último ano**, com uma caveira, marca o animal que está perto de morrer de velhice. No WOTH2, ele morre na virada do ano. No HS3, cada animal tem a sua própria duração de vida e morre no dia em que a alcança, em até um ano (72 horas do jogo): um animal mais velho pode viver mais do que outro mais novo do mesmo bando.
 - **Etiquetas** ajudam a planejar: **Observar**, **Deixar crescer** e **Abater**.
 
 ### Verificar os animais de cada ano

@@ -2,6 +2,20 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.6 — 2026-12-22
+
+### Melhorado
+
+- **WOTH2:** o maior troféu do rebanho, no painel e no mapa, conta só os animais vivos. Quem foi abatido ou saiu do save deixa de contar.
+- **WOTH2:** no mapa, o selo de estrelas fica encostado no ícone do rebanho.
+- **Geral:** o animal no último ano de vida aparece com a mesma caveira no mapa, no caderno e nas listas.
+
+### Corrigido
+
+- **HS3:** a marca de último ano de vida agora segue só a duração de vida de cada animal, como o jogo faz. Antes ela também olhava a idade máxima da espécie e deixava sem marca animais que estavam para morrer.
+- **HS3:** na lista "Não estão mais no save", o animal que morreu de velho continua aparecendo, agora com o motivo "No último ano de vida". Antes ele saía como "Abatido, não recolhido".
+- **WOTH2:** no painel do rebanho, a coluna ✓ podia ficar para fora e criar uma barra de rolagem embaixo.
+
 ## 1.0.5 — 2026-12-22
 
 ### Novo

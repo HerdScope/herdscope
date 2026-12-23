@@ -105,7 +105,8 @@ Opens when you click a herd. It shows three lists: the living members, from olde
 The "No longer in the save" list shows the animals you wrote down that left the save. With "Not found" on, it also shows animals without notes that left the herd with no harvest recorded, up to 10, most recent first, with the reason and the save in which it showed up. An animal you shot but have not harvested yet stays in this list until you harvest it; once the game records the harvest, it moves to the harvested list. In Hunting Simulator 3, it shows with the reason "Shot, not harvested yet" and leaves the members right away; if the game removes the carcass before the harvest, it stays in the list as "No harvest recorded". If the game does not save between the shot and the harvest, the animal goes straight to the harvested list.
 
 - **Fitness** (WOTH2) or **Genetic potential** (HS3) is the genetic quality of the animal. The highest in the herd is highlighted.
-- **In the last year** marks an animal that dies when the year turns if it is not harvested.
+- **Best trophy** is the highest number of stars written down among the living animals of the herd. It is the same as the ★ badge on the map. Animals harvested or gone from the save do not count.
+- **In the last year**, with a skull, marks an animal that is close to dying of old age. In WOTH2, it dies when the year turns. In HS3, each animal has its own lifespan and dies on the day it reaches it, within one year (72 game hours): an older animal can outlive a younger one in the same herd.
 - **Tags** help you plan: **Watch**, **Let grow** and **Harvest**.
 
 ### Checking the animals each year
