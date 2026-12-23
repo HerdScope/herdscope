@@ -44,9 +44,9 @@ If the save file becomes another game, a new game or an old copy, HerdScope stop
 
 - **Clear and start over**: deletes this save's history and notes and reads the current file. A copy of the database is kept first.
 - **Do not read this save**: leaves everything as it is. Reading resumes on its own when the original save is back.
-- **Keep and continue**: shown when the save is from the same game but is an older copy or has other kills (for example, after choosing a version in Steam Cloud). Use it if you will keep playing with that save. The history stays.
+- **Keep and continue**: shown when the file is an older copy of the same game (for example, after choosing a version in Steam Cloud). Use it if you will keep playing with that copy. The history stays.
 
-In HS3, the game keeps a limited number of kills per map and drops the oldest ones. That does not count as a replaced save: HerdScope keeps reading and keeps in the history the kills it already knew.
+In HS3, the game keeps a limited number of kills and drops some when new ones come in. That does not count as a replaced save: as long as the save is from the same game, HerdScope keeps reading and keeps in the history the kills it already knew.
 
 ## Dashboard
 

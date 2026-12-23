@@ -2,6 +2,12 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.8 — 2026-12-23
+
+### Fixed
+
+- **HS3:** the "this does not look like the same save" notice could still come back after every kill for players with many kills. Now, as long as the save is from the same game, the app keeps reading without asking and keeps in the history the kills the game drops. The notice is left for another game or an older copy of the save.
+
 ## 1.0.7 — 2026-12-23
 
 ### Improved

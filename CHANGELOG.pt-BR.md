@@ -2,6 +2,12 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.8 — 2026-12-23
+
+### Corrigido
+
+- **HS3:** o aviso "este não parece o mesmo save" ainda podia voltar a cada abate de quem tem muitos abates. Agora, enquanto o save for do mesmo jogo, o app continua lendo sem perguntar e mantém no histórico os abates que o jogo descarta. O aviso fica para outro jogo ou uma cópia mais antiga do save.
+
 ## 1.0.7 — 2026-12-23
 
 ### Melhorado

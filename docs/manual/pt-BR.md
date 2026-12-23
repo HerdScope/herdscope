@@ -44,9 +44,9 @@ Se o arquivo do save virar outro jogo, um jogo novo ou uma cópia antiga, o Herd
 
 - **Limpar e começar de novo:** apaga o histórico e as anotações deste save e lê o arquivo atual. Uma cópia do banco de dados é guardada antes.
 - **Não ler este save:** mantém tudo como está. A leitura volta sozinha quando o save original voltar.
-- **Manter e continuar:** aparece quando o save é do mesmo jogo, mas é uma cópia mais antiga ou tem outros abates (por exemplo, depois de escolher uma versão na Steam Cloud). Use se você vai seguir jogando com ele. O histórico fica.
+- **Manter e continuar:** aparece quando o arquivo é uma cópia mais antiga do mesmo jogo (por exemplo, depois de escolher uma versão na Steam Cloud). Use se você vai seguir jogando com ela. O histórico fica.
 
-No HS3, o jogo guarda um número limitado de abates por mapa e descarta os mais antigos. Isso não conta como troca: o HerdScope continua lendo e mantém no histórico os abates que já conhecia.
+No HS3, o jogo guarda um número limitado de abates e descarta alguns quando entram outros. Isso não conta como troca: enquanto o save for do mesmo jogo, o HerdScope continua lendo e mantém no histórico os abates que já conhecia.
 
 ## Painel
 
