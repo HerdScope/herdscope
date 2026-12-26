@@ -1,4 +1,5 @@
-# Publica os rascunhos na hora marcada, só se tiverem os três arquivos da versão.
+# Publica os rascunhos na hora marcada, só se tiverem os quatro arquivos da versão. O "-update.exe" é o
+# mesmo instalador, baixado pelo app: assim as atualizações são contadas separadas das instalações novas.
 # Com um rascunho para mais tarde, a tarefa fica esperando e publica na hora. Cada execução espera até
 # 5 horas (o limite do GitHub é 6) e então chama a próxima. O cron é a reserva: o GitHub só o roda de
 # tempos em tempos (4 a 7 horas de intervalo em dezembro de 2026). Também dá para rodar à mão.
@@ -87,7 +88,7 @@ jobs:
               fi
               assets=$(echo "$release" | jq -r '.assets[].name' | tr -d '\r')
               missing=""
-              for f in "HerdScope_${version}_x64-setup.exe" "HerdScope_${version}_x64-setup.exe.sig" latest.json; do
+              for f in "HerdScope_${version}_x64-setup.exe" "HerdScope_${version}_x64-setup.exe.sig" "HerdScope_${version}_x64-update.exe" latest.json; do
                 echo "$assets" | grep -qxF "$f" || missing="$missing $f"
               done
               if [ -n "$missing" ]; then echo "::error::$tag: missing files:$missing"; failed=1; continue; fi
