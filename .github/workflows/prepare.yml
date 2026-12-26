@@ -12,6 +12,7 @@ on:
         required: false
 permissions:
   contents: write
+  actions: write
 jobs:
   draft:
     runs-on: ubuntu-latest
@@ -30,3 +31,5 @@ jobs:
           cp "notes/$VERSION.md" body.md
           printf '\n<!-- publish-at: %s -->\n' "$when" >> body.md
           gh release create "v$VERSION" --draft --target "$GITHUB_SHA" --title "HerdScope $VERSION" --notes-file body.md
+          # Com hora marcada, já deixa publish.yml esperando.
+          if [ -n "$PUBLISH_AT" ]; then gh workflow run publish.yml --repo "$GITHUB_REPOSITORY"; fi

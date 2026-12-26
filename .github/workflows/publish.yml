@@ -1,36 +1,89 @@
-# Publica os rascunhos cuja hora chegou, só se tiverem os três arquivos da versão.
-# Roda a cada 15 minutos; o GitHub pode atrasar alguns minutos. Também dá para rodar à mão.
+# Publica os rascunhos na hora marcada, só se tiverem os três arquivos da versão.
+# Com um rascunho para mais tarde, a tarefa fica esperando e publica na hora. Cada execução espera até
+# 5 horas (o limite do GitHub é 6) e então chama a próxima. O cron é a reserva: o GitHub só o roda de
+# tempos em tempos (4 a 7 horas de intervalo em dezembro de 2026). Também dá para rodar à mão.
 name: Publish scheduled releases
 on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: "How long this run may wait before starting the next one"
+        required: false
+        default: "300"
 permissions:
   contents: write
+  actions: write
+# Uma espera de cada vez; a seguinte entra na fila até esta terminar.
+concurrency:
+  group: publish
+  cancel-in-progress: false
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - name: Publish due drafts
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          MAX_MINUTES: ${{ inputs.max_minutes || '300' }}
+          POLL: "120"
         run: |
-          set -eu
-          now=$(date -u +%s)
-          gh api "repos/$REPO/releases?per_page=30" --jq '.[] | select(.draft) | @base64' | while read -r row; do
-            release=$(echo "$row" | base64 -d)
-            tag=$(echo "$release" | jq -r .tag_name)
-            version=${tag#v}
-            when=$(echo "$release" | jq -r .body | sed -n 's/.*<!-- publish-at: \(.*\) -->.*/\1/p' | tail -1)
-            if [ -z "$when" ]; then echo "$tag: no publish-at, skipped"; continue; fi
-            if [ "$(date -u -d "$when" +%s)" -gt "$now" ]; then echo "$tag: waiting for $when"; continue; fi
-            assets=$(echo "$release" | jq -r '.assets[].name')
-            missing=""
-            for f in "HerdScope_${version}_x64-setup.exe" "HerdScope_${version}_x64-setup.exe.sig" latest.json; do
-              echo "$assets" | grep -qxF "$f" || missing="$missing $f"
+          set -u
+          [[ "$MAX_MINUTES" =~ ^[0-9]+$ ]] && [ "$MAX_MINUTES" -le 330 ] || { echo "invalid max_minutes"; exit 1; }
+          limit=$(( $(date -u +%s) + MAX_MINUTES * 60 ))
+          errors=0
+          failed=""
+          while true; do
+            # Uma falha passageira da API não derruba a espera.
+            if ! drafts=$(gh api "repos/$REPO/releases?per_page=30" --jq '.[] | select(.draft) | @base64'); then
+              errors=$((errors + 1))
+              [ "$errors" -lt 30 ] || { echo "::error::could not read the releases"; exit 1; }
+              sleep 30; continue
+            fi
+            errors=0
+            failed=""
+            next=""
+            for row in $drafts; do
+              release=$(echo "$row" | base64 -d)
+              tag=$(echo "$release" | jq -r .tag_name)
+              version=${tag#v}
+              when=$(echo "$release" | jq -r .body | tr -d '\r' | sed -n 's/.*<!-- publish-at: \(.*\) -->.*/\1/p' | tail -1)
+              if [ -z "$when" ]; then echo "$tag: no publish-at, skipped"; continue; fi
+              at=$(date -u -d "$when" +%s) || { echo "::error::$tag: invalid publish-at: $when"; failed=1; continue; }
+              if [ "$at" -gt "$(date -u +%s)" ]; then
+                echo "$(date -u +%H:%M:%SZ) $tag: waiting for $when"
+                if [ -z "$next" ] || [ "$at" -lt "$next" ]; then next=$at; fi
+                continue
+              fi
+              assets=$(echo "$release" | jq -r '.assets[].name' | tr -d '\r')
+              missing=""
+              for f in "HerdScope_${version}_x64-setup.exe" "HerdScope_${version}_x64-setup.exe.sig" latest.json; do
+                echo "$assets" | grep -qxF "$f" || missing="$missing $f"
+              done
+              if [ -n "$missing" ]; then echo "::error::$tag: missing files:$missing"; failed=1; continue; fi
+              if gh release edit "$tag" --repo "$REPO" --draft=false --latest; then
+                echo "$(date -u +%H:%M:%SZ) $tag: published"
+              else
+                echo "::warning::$tag: could not publish, trying again"
+                next=$(( $(date -u +%s) + 15 ))
+              fi
             done
-            if [ -n "$missing" ]; then echo "::error::$tag: missing files:$missing"; continue; fi
-            gh release edit "$tag" --repo "$REPO" --draft=false --latest
-            echo "$tag: published"
+            [ -n "$next" ] || break
+            now=$(date -u +%s)
+            if [ "$now" -ge "$limit" ]; then
+              for i in 1 2 3 4 5; do
+                gh workflow run publish.yml --repo "$REPO" && { echo "next run started"; exit 0; }
+                sleep 30
+              done
+              echo "::error::could not start the next run"; exit 1
+            fi
+            left=$(( next - now ))
+            [ "$left" -gt 0 ] || left=1
+            [ "$left" -le "$POLL" ] || left=$POLL
+            [ "$left" -le $(( limit - now )) ] || left=$(( limit - now ))
+            sleep "$left"
           done
+          [ -z "$failed" ] || exit 1
