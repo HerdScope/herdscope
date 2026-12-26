@@ -2,6 +2,28 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.10 — 2026-12-26
+
+### New
+
+- **General:** in the Kills tab of the Dashboard, the Taxidermied animals list shows the ones you had taxidermied, with date, weapon and ammo, shots, distance, weight, fitness and the trophy: stars and score in WOTH2, medal in HS3. Click an animal to see each shot and, in WOTH2, the measurements.
+- **General:** the Species filters on the map and on the Herds screen accept more than one species at the same time. On the Herds screen, the list shows only the species of the chosen map.
+- **HS3:** on the map, a star marks the herds and groups with at least one animal above 90% genetic potential. It doesn't show for Ranger.
+- **HS3:** the herd panel shows the recommended calibers for the species, split into rifle, shotgun, and bow and crossbow. Only these give the caliber points in the hunt.
+- **HS3:** the herd panel shows whether you are carrying a recommended caliber for the species: green check when one of your equipped weapons fits, red X when none does.
+- **HS3:** next to the license you see how many animals it still covers, such as "3 of 4 left", or that it is unlimited.
+
+### Improved
+
+- **General:** on the Dashboard, the By weapon chart shows the caliber next to the weapon. A weapon used with more than one caliber gets one bar for each.
+- **General:** in the herd panel, the explanations of each list fold and unfold with it. For Ranger, the member list can be folded too.
+- **General:** the Support screen explains better when the badge appears and when the name enters the credits, which gained one more supporter and are now listed one below the other.
+- **HS3:** bears, cougars, bobcats and foxes appear together with the herds, on the map and on the Herds screen. The Birds and other animals option became Birds and small animals and hides only birds, rabbits, hares and prairie dogs.
+
+### Fixed
+
+- **HS3:** clicking an animal without a herd (bear, cougar, bobcat, fox, rabbit, hare, prairie dog and birds) shows its zones on the map, as herds already did. Clicking the zone opens the animal's panel.
+
 ## 1.0.9 — 2026-12-23
 
 ### New

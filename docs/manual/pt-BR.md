@@ -46,7 +46,7 @@ Se o arquivo do save virar outro jogo, um jogo novo ou uma cópia antiga, o Herd
 - **Não ler este save:** mantém tudo como está. A leitura volta sozinha quando o save original voltar.
 - **Manter e continuar:** aparece quando o arquivo é uma cópia mais antiga do mesmo jogo (por exemplo, depois de escolher uma versão na Steam Cloud). Use se você vai seguir jogando com ela. O histórico fica.
 
-No HS3, o jogo guarda até 500 abates por mapa e descarta os mais antigos quando entram outros (os empalhados ficam). Isso não conta como troca: enquanto o save for do mesmo jogo, o HerdScope continua lendo e mantém no histórico os abates que já conhecia.
+No HS3, o jogo guarda até 500 abates por mapa e descarta os mais antigos quando entram outros (os taxidermizados ficam). Isso não conta como troca: enquanto o save for do mesmo jogo, o HerdScope continua lendo e mantém no histórico os abates que já conhecia.
 
 ## Painel
 
@@ -57,8 +57,11 @@ Na aba **População** estão os animais da última importação, por espécie, 
 Na aba **Abates** estão as suas estatísticas, com filtros de período, mapa e espécie:
 
 - recordes por espécie, melhor troféu e tiro mais longo;
-- abates por arma, munição, clima, distância e hora do dia;
+- abates por arma (com o calibre), munição, clima, distância e hora do dia;
+- **Animais taxidermizados**, com os que você mandou taxidermizar;
 - **Todos os abates**, a lista completa.
+
+Em **Animais taxidermizados** aparecem a data, o peso, a distância, os tiros, a arma e a munição, o condicionamento, a classificação da caça e o troféu: estrelas e pontuação no WOTH2, pontuação e medalha no HS3. Clique num animal para ver cada tiro e, no WOTH2, as medidas do troféu. No WOTH2, só os animais taxidermizados têm os tiros gravados no save.
 
 No HS3, o save guarda também cada tiro. Por isso aparecem a média de cada item da pontuação, em **Onde você perde pontos na caça**, e os tiros de cada abate. Só entram os tiros que acertaram o animal.
 
@@ -66,9 +69,9 @@ No HS3, o save guarda também cada tiro. Por isso aparecem a média de cada item
 
 ![Mapa com rebanhos, divisas dos habitats e descobertas](img/pt-BR/mapa.webp)
 
-Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que aparece: rebanhos, zonas, animais, abates, os seus pontos e o jogador. Os botões **Filtros**, **Painel** e **Calendário / Previsão tempo** escondem partes da tela para o mapa ficar maior.
+Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que aparece: rebanhos, zonas, animais, abates, os seus pontos e o jogador. Os botões **Filtros**, **Painel** e **Calendário / Previsão tempo** escondem partes da tela para o mapa ficar maior. No filtro **Espécie** você pode marcar mais de uma ao mesmo tempo.
 
-- Clique num rebanho para ver as zonas e o caderno dele.
+- Clique num rebanho para ver as zonas e o caderno dele. No HS3, vale também para as aves e os outros animais sem rebanho, como o lince, a raposa, o puma e o urso. Esses quatro contam como rebanhos; **Aves e animais pequenos** mostra ou esconde só as aves, os coelhos, as lebres e os cães-da-pradaria.
 - Clique num rebanho com o botão direito para abrir a anotação.
 - Use **Filtros do jogo** para ligar os pontos de interesse, os nomes das regiões, as estradas e a névoa do mapa.
 - Clique em **Eu** para levar o mapa até onde você está. É a posição do último save, não em tempo real.
@@ -107,9 +110,12 @@ Abre quando você clica num rebanho. Mostra três listas: os membros vivos, do m
 A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. O animal abatido e ainda não recolhido fica nessa lista até a recolha; quando o jogo grava o abate, ele passa para os abatidos. No Hunting Simulator 3, ele aparece com o motivo "Abatido, não recolhido" e já sai dos membros; se o jogo apagar a carcaça antes da recolha, ele continua na lista como "Sem abate registrado". Se o jogo não gravar o save entre o tiro e a recolha, o animal vai direto para os abatidos.
 
 - **Condicionamento** (WOTH2) ou **Potencial genético** (HS3) é a qualidade genética do animal. O maior do rebanho aparece em destaque.
+- No HS3, uma estrela sem número no mapa marca os rebanhos e grupos com pelo menos um animal acima de 90% de potencial genético. Não aparece no Guarda Florestal.
 - **Maior troféu** é o maior número de estrelas anotado entre os animais vivos do rebanho. É o mesmo do selo ★ no mapa. Quem foi abatido ou saiu do save não conta.
 - **No último ano**, com uma caveira, marca o animal que está perto de morrer de velhice. No WOTH2, ele morre na virada do ano. No HS3, cada animal tem a sua própria duração de vida e morre no dia em que a alcança, em até um ano (72 horas do jogo): um animal mais velho pode viver mais do que outro mais novo do mesmo bando.
-- **Licença** (HS3) mostra um escudo com o verificado verde quando você tem licença para a espécie naquele mapa, e com o X vermelho quando não tem mais. A licença se esgota com o uso e precisa ser comprada de novo no jogo. Vale o que estava na última gravação.
+- **Licença** (HS3) mostra um escudo com o verificado verde quando você tem licença para a espécie naquele mapa, e com o X vermelho quando não tem mais. A licença se esgota com o uso e precisa ser comprada de novo no jogo. Ao lado do escudo aparece quantos animais ela ainda permite ("restam 3 de 4") ou se é ilimitada. Vale o que estava na última gravação.
+- **Calibre equipado** (HS3), logo abaixo, mostra o verificado verde quando uma das armas que você leva tem um calibre recomendado para a espécie, com o nome dele, e o X vermelho quando nenhuma tem, com os calibres que você leva. Trocou de arma no jogo? O painel muda na próxima gravação.
+- **Calibres recomendados** (HS3) lista as munições que o jogo indica para a espécie, por tipo de arma. Só elas dão os pontos de calibre na pontuação da caça.
 - A pelagem rara dos abatidos aparece sempre. A dos animais vivos só aparece com **Não encontrados** ligado, para não estragar a surpresa.
 - **Etiquetas** ajudam a planejar: **Observar**, **Deixar crescer** e **Abater**.
 
@@ -140,7 +146,7 @@ As estrelas valem só para o WOTH2. O HS3 não tem estrelas, tem medalhas.
 
 ![Lista de rebanhos de todos os mapas, com os filtros](img/pt-BR/rebanhos.webp)
 
-Todos os rebanhos do save, de todos os mapas, numa lista só. Filtre por espécie, estado no habitat, anotação, indicador, animal no último ano ou animais que ainda falta verificar.
+Todos os rebanhos do save, de todos os mapas, numa lista só. Filtre por espécie (dá para marcar mais de uma ao mesmo tempo), estado no habitat, anotação, indicador, animal no último ano ou animais que ainda falta verificar.
 
 A coluna **Indicador** resume a qualidade dos animais vivos do rebanho:
 

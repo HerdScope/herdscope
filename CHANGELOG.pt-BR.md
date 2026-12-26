@@ -2,6 +2,28 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.10 — 2026-12-26
+
+### Novo
+
+- **Geral:** na aba Abates do Painel, a lista Animais taxidermizados mostra os que você mandou taxidermizar, com data, arma e munição, tiros, distância, peso, condicionamento e o troféu: estrelas e pontuação no WOTH2, medalha no HS3. Clique num animal para ver cada tiro e, no WOTH2, as medidas.
+- **Geral:** o filtro Espécie do mapa e o da tela Rebanhos aceitam mais de uma espécie ao mesmo tempo. Em Rebanhos, a lista mostra só as espécies do mapa escolhido.
+- **HS3:** no mapa, uma estrela marca os rebanhos e grupos com pelo menos um animal acima de 90% de potencial genético. Ela não aparece no Guarda Florestal.
+- **HS3:** o painel do rebanho mostra os calibres recomendados para a espécie, separados por rifle, escopeta, arco e besta. Só eles dão os pontos de calibre na caça.
+- **HS3:** o painel do rebanho mostra se você está com um calibre recomendado para a espécie: verificado verde quando uma das armas equipadas serve, X vermelho quando nenhuma serve.
+- **HS3:** ao lado da licença aparece quantos animais ela ainda permite, como "restam 3 de 4", ou se é ilimitada.
+
+### Melhorado
+
+- **Geral:** no Painel, o gráfico Por arma mostra o calibre ao lado da arma. A arma usada com mais de um calibre tem uma barra para cada um.
+- **Geral:** no painel do rebanho, as explicações de cada lista recolhem e expandem junto com ela. No Guarda Florestal, a lista de membros também pode ser recolhida.
+- **Geral:** a tela Apoiar explica melhor quando o selo aparece e quando o nome entra nos créditos, que ganharam mais um apoiador e agora aparecem um abaixo do outro.
+- **HS3:** urso, puma, lince e raposa aparecem junto com os rebanhos, no mapa e na tela Rebanhos. A opção Aves e outros animais virou Aves e animais pequenos e esconde só aves, coelhos, lebres e cães-da-pradaria.
+
+### Corrigido
+
+- **HS3:** clicar num animal sem rebanho (urso, puma, lince, raposa, coelho, lebre, cão-da-pradaria e aves) mostra no mapa as zonas dele, como já acontecia com os rebanhos. Clicar na zona abre o painel do animal.
+
 ## 1.0.9 — 2026-12-23
 
 ### Novo

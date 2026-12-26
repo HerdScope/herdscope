@@ -57,8 +57,11 @@ The **Population** tab shows the animals in the last import, by species, with ma
 The **Kills** tab shows your statistics, with filters for period, map and species:
 
 - records by species, best trophy and longest shot;
-- kills by weapon, ammo, weather, distance and time of day;
+- kills by weapon (with the caliber), ammo, weather, distance and time of day;
+- **Taxidermied animals**, the ones you had taxidermied;
 - **All kills**, the full list.
+
+**Taxidermied animals** shows the date, weight, distance, shots, weapon and ammo, fitness, hunt rating and the trophy: stars and score in WOTH2, score and medal in HS3. Click an animal to see each shot and, in WOTH2, the trophy measurements. In WOTH2, only taxidermied animals have their shots kept in the save.
 
 In HS3 the save also keeps each shot. That is why you see your average for each scoring item, in **Where you lose hunting points**, and the shots of each kill. Only shots that hit the animal are included.
 
@@ -66,9 +69,9 @@ In HS3 the save also keeps each shot. That is why you see your average for each 
 
 ![Map with herds, habitat borders and discoveries](img/en/mapa.webp)
 
-Choose the save and the map at the top of the screen. Under **Show**, turn on and off what appears: herds, zones, animals, kills, your points and the player. The **Filters**, **Panel** and **Calendar / Forecast** buttons hide parts of the screen to make the map larger.
+Choose the save and the map at the top of the screen. Under **Show**, turn on and off what appears: herds, zones, animals, kills, your points and the player. The **Filters**, **Panel** and **Calendar / Forecast** buttons hide parts of the screen to make the map larger. In the **Species** filter you can tick more than one at the same time.
 
-- Click a herd to see its zones and notebook.
+- Click a herd to see its zones and notebook. In HS3 this also works for birds and other animals without a herd, such as the bobcat, the fox, the cougar and the bear. Those four count as herds; **Birds and small animals** shows or hides only birds, rabbits, hares and prairie dogs.
 - Right-click a herd to open its note.
 - Use **Game filters** to turn on points of interest, region names, roads and the map fog.
 - Click **Me** to move the map to where you are. It is the position in the last save, not in real time.
@@ -107,9 +110,12 @@ Opens when you click a herd. It shows three lists: the living members, from olde
 The "No longer in the save" list shows the animals you wrote down that left the save. With "Not found" on, it also shows animals without notes that left the herd with no harvest recorded, up to 10, most recent first, with the reason and the save in which it showed up. An animal you shot but have not harvested yet stays in this list until you harvest it; once the game records the harvest, it moves to the harvested list. In Hunting Simulator 3, it shows with the reason "Shot, not harvested yet" and leaves the members right away; if the game removes the carcass before the harvest, it stays in the list as "No harvest recorded". If the game does not save between the shot and the harvest, the animal goes straight to the harvested list.
 
 - **Fitness** (WOTH2) or **Genetic potential** (HS3) is the genetic quality of the animal. The highest in the herd is highlighted.
+- In HS3, a star without a number on the map marks the herds and groups with at least one animal above 90% genetic potential. It does not show for Ranger.
 - **Best trophy** is the highest number of stars written down among the living animals of the herd. It is the same as the ★ badge on the map. Animals harvested or gone from the save do not count.
 - **In the last year**, with a skull, marks an animal that is close to dying of old age. In WOTH2, it dies when the year turns. In HS3, each animal has its own lifespan and dies on the day it reaches it, within one year (72 game hours): an older animal can outlive a younger one in the same herd.
-- **License** (HS3) shows a shield with a green check when you have a license for the species on that map, and with a red X when you have none left. A license runs out with use and has to be bought again in the game. It reflects the last game save.
+- **License** (HS3) shows a shield with a green check when you have a license for the species on that map, and with a red X when you have none left. A license runs out with use and has to be bought again in the game. Next to the shield you see how many animals it still covers ("3 of 4 left") or that it is unlimited. It reflects the last game save.
+- **Equipped caliber** (HS3), right below, shows a green check when one of the weapons you carry has a recommended caliber for the species, with its name, and a red X when none has, with the calibers you carry. Changed weapons in the game? The panel updates on the next save.
+- **Recommended calibers** (HS3) lists the ammo the game suggests for the species, by weapon type. Only these give the caliber points in the hunt score.
 - The rare coat always shows for harvested animals. For living animals it only shows with **Not found** on, so the surprise is not spoiled.
 - **Tags** help you plan: **Watch**, **Let grow** and **Harvest**.
 
@@ -140,7 +146,7 @@ Stars apply only to WOTH2. HS3 has medals instead of stars.
 
 ![List of herds on every map, with the filters](img/en/rebanhos.webp)
 
-Every herd in the save, on every map, in one list. Filter by species, state in the habitat, note, indicator, animal in the last year or animals still to check.
+Every herd in the save, on every map, in one list. Filter by species (you can tick more than one at the same time), state in the habitat, note, indicator, animal in the last year or animals still to check.
 
 The **Indicator** column sums up the quality of the living animals in the herd:
 
