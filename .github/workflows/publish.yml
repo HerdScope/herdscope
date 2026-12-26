@@ -2,6 +2,8 @@
 # Com um rascunho para mais tarde, a tarefa fica esperando e publica na hora. Cada execução espera até
 # 5 horas (o limite do GitHub é 6) e então chama a próxima. O cron é a reserva: o GitHub só o roda de
 # tempos em tempos (4 a 7 horas de intervalo em dezembro de 2026). Também dá para rodar à mão.
+# Se o rascunho tiver o content.tar.gz (novidades, manual e README guardados até a hora), a tarefa o envia
+# ao repositório e o tira da versão antes de publicar.
 name: Publish scheduled releases
 on:
   schedule:
@@ -30,12 +32,37 @@ jobs:
           REPO: ${{ github.repository }}
           MAX_MINUTES: ${{ inputs.max_minutes || '300' }}
           POLL: "120"
+          CLONE_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
         run: |
           set -u
           [[ "$MAX_MINUTES" =~ ^[0-9]+$ ]] && [ "$MAX_MINUTES" -le 330 ] || { echo "invalid max_minutes"; exit 1; }
           limit=$(( $(date -u +%s) + MAX_MINUTES * 60 ))
+          # Envia ao repositório o conteúdo guardado no rascunho; no fim, "commit" é o commit da versão.
+          push_content() {
+            local tag=$1 version=$2 has=$3 work
+            work=$(mktemp -d) || return 1
+            commit=""
+            git clone -q --depth 1 "$CLONE_URL" "$work/repo" || return 1
+            if [ -n "$has" ]; then
+              gh release download "$tag" --repo "$REPO" --pattern content.tar.gz --dir "$work" || return 1
+              mkdir "$work/new" && tar -xzf "$work/content.tar.gz" -C "$work/new" || return 1
+              [ -f "$work/new/README.md" ] && [ -f "$work/new/notes/$version.md" ] || { echo "$tag: incomplete content.tar.gz"; return 1; }
+              [ ! -e "$work/new/.git" ] && [ ! -e "$work/new/.github" ] || { echo "$tag: unexpected files in content.tar.gz"; return 1; }
+              git -C "$work/repo" rm -rq -- . ':(exclude).github' || return 1
+              cp -a "$work/new/." "$work/repo/" || return 1
+              git -C "$work/repo" add -A || return 1
+              if ! git -C "$work/repo" diff --cached --quiet; then
+                git -C "$work/repo" -c user.name=HerdScope -c user.email=noreply@herdscope.invalid commit -q -m "HerdScope $version" || return 1
+                git -C "$work/repo" push -q origin HEAD || return 1
+              fi
+              gh release delete-asset "$tag" content.tar.gz --repo "$REPO" --yes || echo "::warning::$tag: content.tar.gz is still in the release"
+            fi
+            [ -f "$work/repo/notes/$version.md" ] || { echo "$tag: missing notes/$version.md"; return 1; }
+            commit=$(git -C "$work/repo" rev-parse HEAD)
+          }
           errors=0
           failed=""
+          content_error=""
           while true; do
             # Uma falha passageira da API não derruba a espera.
             if ! drafts=$(gh api "repos/$REPO/releases?per_page=30" --jq '.[] | select(.draft) | @base64'); then
@@ -64,7 +91,17 @@ jobs:
                 echo "$assets" | grep -qxF "$f" || missing="$missing $f"
               done
               if [ -n "$missing" ]; then echo "::error::$tag: missing files:$missing"; failed=1; continue; fi
-              if gh release edit "$tag" --repo "$REPO" --draft=false --latest; then
+              has=$(echo "$assets" | grep -xF content.tar.gz) || has=""
+              commit=""
+              for i in 1 2 3; do
+                push_content "$tag" "$version" "$has" && break
+                commit=""
+                sleep 15
+              done
+              # Sem o conteúdo, a versão sai assim mesmo; o erro fica marcado, e ele é enviado à mão.
+              if [ -z "$commit" ]; then echo "::error::$tag: the repository content was not updated"; content_error=1; fi
+              if { [ -n "$commit" ] && gh release edit "$tag" --repo "$REPO" --target "$commit" --draft=false --latest; } ||
+                gh release edit "$tag" --repo "$REPO" --draft=false --latest; then
                 echo "$(date -u +%H:%M:%SZ) $tag: published"
               else
                 echo "::warning::$tag: could not publish, trying again"
@@ -86,4 +123,4 @@ jobs:
             [ "$left" -le $(( limit - now )) ] || left=$(( limit - now ))
             sleep "$left"
           done
-          [ -z "$failed" ] || exit 1
+          [ -z "$failed$content_error" ] || exit 1

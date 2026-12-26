@@ -28,7 +28,14 @@ jobs:
           [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "invalid version: $VERSION"; exit 1; }
           when="${PUBLISH_AT:-$(date -u +%Y-%m-%dT%H:%M:%SZ)}"
           date -u -d "$when" > /dev/null
-          cp "notes/$VERSION.md" body.md
+          if [ -f "notes/$VERSION.md" ]; then
+            cp "notes/$VERSION.md" body.md
+          elif [ -n "$PUBLISH_AT" ]; then
+            # Versão guardada até a hora: o texto é posto depois, direto no rascunho.
+            echo "HerdScope $VERSION" > body.md
+          else
+            echo "missing notes/$VERSION.md"; exit 1
+          fi
           printf '\n<!-- publish-at: %s -->\n' "$when" >> body.md
           gh release create "v$VERSION" --draft --target "$GITHUB_SHA" --title "HerdScope $VERSION" --notes-file body.md
           # Com hora marcada, já deixa publish.yml esperando.
