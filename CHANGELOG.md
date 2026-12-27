@@ -2,6 +2,24 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.11 — 2026-12-27
+
+### New
+
+- **General:** in the herd notebook, a bullet next to the age marks a living animal that has already been shot. It only shows with "Not found" on.
+- **WOTH2:** the map shows the equipment you left in the world: tent, tripod, blind, decoy and vehicle. The Equipment option, under Show, turns it on and off.
+
+### Improved
+
+- **General:** the Herds screen remembers your last filters and the list order, separately for each save, even after you close the app.
+- **General:** the color picked in a note also paints the animal icon on the map, not just the outline.
+
+### Fixed
+
+- **General:** Dashboard, Map, History and Herds, when opened right after the app started, could get stuck on the "No saves imported yet" notice. They now load on their own as soon as the saves are read.
+- **WOTH2:** an animal you shot but have not harvested yet shows as "Shot, not harvested yet". Before, it looked as if it had simply left the save or, in some cases, stayed among the living.
+- **WOTH2:** some herds showed no need zones on the map.
+
 ## 1.0.10 — 2026-12-26
 
 ### New

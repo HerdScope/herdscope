@@ -69,10 +69,10 @@ No HS3, o save guarda também cada tiro. Por isso aparecem a média de cada item
 
 ![Mapa com rebanhos, divisas dos habitats e descobertas](img/pt-BR/mapa.webp)
 
-Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que aparece: rebanhos, zonas, animais, abates, os seus pontos e o jogador. Os botões **Filtros**, **Painel** e **Calendário / Previsão tempo** escondem partes da tela para o mapa ficar maior. No filtro **Espécie** você pode marcar mais de uma ao mesmo tempo.
+Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que aparece: rebanhos, zonas, animais, abates, os seus pontos, os equipamentos (WOTH2) e o jogador. Os botões **Filtros**, **Painel** e **Calendário / Previsão tempo** escondem partes da tela para o mapa ficar maior. No filtro **Espécie** você pode marcar mais de uma ao mesmo tempo.
 
 - Clique num rebanho para ver as zonas e o caderno dele. No HS3, vale também para as aves e os outros animais sem rebanho, como o lince, a raposa, o puma e o urso. Esses quatro contam como rebanhos; **Aves e animais pequenos** mostra ou esconde só as aves, os coelhos, as lebres e os cães-da-pradaria.
-- Clique num rebanho com o botão direito para abrir a anotação.
+- Clique num rebanho com o botão direito para abrir a anotação. A cor escolhida ali pinta o ícone do rebanho no mapa.
 - Use **Filtros do jogo** para ligar os pontos de interesse, os nomes das regiões, as estradas e a névoa do mapa.
 - Clique em **Eu** para levar o mapa até onde você está. É a posição do último save, não em tempo real.
 
@@ -85,7 +85,7 @@ A imagem não vem com o HerdScope: ela é tirada do jogo instalado no seu comput
 Cada rebanho tem zonas de descanso, alimentação e bebida, e o painel mostra os horários da espécie em cada tipo. Os horários são os do relógio do jogo.
 
 - O contorno tracejado é uma zona que você ainda não encontrou no jogo.
-- No WOTH2, o tamanho do círculo é a área da zona.
+- No WOTH2, o tamanho do círculo é a área da zona. Em poucos rebanhos, como os de missão, o jogo só dá o centro, e todos os círculos saem com o mesmo tamanho.
 - No HS3, o círculo marca só o centro da zona. O tom mais forte é a zona que o rebanho usa com frequência; o mais claro, a de visita rara.
 - No HS3, alimentação e bebida dividem um período ativo: os animais ora comem, ora bebem. O save não diz o que eles fazem naquele momento.
 
@@ -97,6 +97,10 @@ O mapa começa mostrando só o que você já descobriu no jogo. Ligue **Não enc
 
 Use **Marcar ponto** para guardar um posto de espera, um avistamento ou um ponto qualquer, com nome e anotação. Arraste o marcador para mudar de lugar. Os pontos existem só no HerdScope, não no jogo.
 
+### Equipamentos no mapa
+
+No WOTH2, **Equipamentos** mostra o que você deixou em cada mapa: barraca, tripé, abrigo de caça, chamarizes e o veículo. Passe o mouse no ícone para ver o nome. Vale a posição da última gravação do jogo; o que você recolhe sai do mapa na gravação seguinte.
+
 ### Relógio e previsão do tempo
 
 Abaixo do mapa aparecem a data, a hora e a previsão do tempo da última gravação do jogo. No WOTH2, cada mudança do clima mostra quanto falta, em horas e minutos, e a hora do jogo em que ela acontece; o jogo mostra o clima de 2 em 2 horas, então a mudança pode cair entre duas linhas dele. No WOTH2, cada ano tem 3 dias. Na virada, os animais no último ano de vida morrem e nascem novos conforme o estado da espécie no habitat.
@@ -107,8 +111,9 @@ Abaixo do mapa aparecem a data, a hora e a previsão do tempo da última gravaç
 
 Abre quando você clica num rebanho. Mostra três listas: os membros vivos, do mais velho ao mais novo; os que não estão mais no save; e os que você abateu. Clique no título de uma lista para recolhê-la ou abri-la. A escolha vale para todos os rebanhos e continua na próxima vez que você abrir o app.
 
-A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. O animal abatido e ainda não recolhido fica nessa lista até a recolha; quando o jogo grava o abate, ele passa para os abatidos. No Hunting Simulator 3, ele aparece com o motivo "Abatido, não recolhido" e já sai dos membros; se o jogo apagar a carcaça antes da recolha, ele continua na lista como "Sem abate registrado". Se o jogo não gravar o save entre o tiro e a recolha, o animal vai direto para os abatidos.
+A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. O animal abatido e ainda não recolhido já sai dos membros e fica nessa lista com o motivo "Abatido, não recolhido" até a recolha; quando o jogo grava o abate, ele passa para os abatidos. Se o jogo apagar a carcaça antes da recolha, ele continua na lista como "Sem abate registrado" ou, se era o caso, "No último ano de vida". Se o jogo não gravar o save entre o tiro e a recolha, o animal vai direto para os abatidos.
 
+- O projétil ao lado da idade marca o animal atingido por um tiro e ainda vivo. Só aparece com "Não encontrados" ligado.
 - **Condicionamento** (WOTH2) ou **Potencial genético** (HS3) é a qualidade genética do animal. O maior do rebanho aparece em destaque.
 - No HS3, uma estrela sem número no mapa marca os rebanhos e grupos com pelo menos um animal acima de 90% de potencial genético. Não aparece no Guarda Florestal.
 - **Maior troféu** é o maior número de estrelas anotado entre os animais vivos do rebanho. É o mesmo do selo ★ no mapa. Quem foi abatido ou saiu do save não conta.
@@ -156,6 +161,8 @@ A coluna **Indicador** resume a qualidade dos animais vivos do rebanho:
 No nível Guarda Florestal, a coluna não aparece.
 
 Clique no animal (ou em qualquer ponto da linha) para ir direto ao mapa: ele abre no mapa certo, centralizado na posição do rebanho, com o rebanho selecionado e o caderno aberto ao lado. O mesmo vale para os animais solitários. Ao voltar para **Rebanhos**, a lista continua com os mesmos filtros, ordem e página.
+
+Os filtros e a ordem ficam guardados neste computador, separados por save: ao fechar e abrir o HerdScope, a tela volta como estava. Use **Limpar filtros** para ver tudo de novo.
 
 ## Histórico
 

@@ -69,10 +69,10 @@ In HS3 the save also keeps each shot. That is why you see your average for each 
 
 ![Map with herds, habitat borders and discoveries](img/en/mapa.webp)
 
-Choose the save and the map at the top of the screen. Under **Show**, turn on and off what appears: herds, zones, animals, kills, your points and the player. The **Filters**, **Panel** and **Calendar / Forecast** buttons hide parts of the screen to make the map larger. In the **Species** filter you can tick more than one at the same time.
+Choose the save and the map at the top of the screen. Under **Show**, turn on and off what appears: herds, zones, animals, kills, your points, equipment (WOTH2) and the player. The **Filters**, **Panel** and **Calendar / Forecast** buttons hide parts of the screen to make the map larger. In the **Species** filter you can tick more than one at the same time.
 
 - Click a herd to see its zones and notebook. In HS3 this also works for birds and other animals without a herd, such as the bobcat, the fox, the cougar and the bear. Those four count as herds; **Birds and small animals** shows or hides only birds, rabbits, hares and prairie dogs.
-- Right-click a herd to open its note.
+- Right-click a herd to open its note. The color you pick there paints the herd icon on the map.
 - Use **Game filters** to turn on points of interest, region names, roads and the map fog.
 - Click **Me** to move the map to where you are. It is the position in the last save, not in real time.
 
@@ -85,7 +85,7 @@ The image does not come with HerdScope: it is taken from the game installed on y
 Each herd has zones for resting, feeding and drinking, and the panel shows when the species uses each type. Times follow the game clock.
 
 - A dashed outline is a zone you have not found in the game yet.
-- In WOTH2, the size of the circle is the area of the zone.
+- In WOTH2, the size of the circle is the area of the zone. For a few herds, such as mission herds, the game gives only the center, and all circles have the same size.
 - In HS3, the circle marks only the center of the zone. The stronger shade is a zone the herd uses often; the lighter one is rarely visited.
 - In HS3, feeding and drinking share one active period: the animals switch between the two. The save does not say what they are doing at that moment.
 
@@ -97,6 +97,10 @@ The map starts by showing only what you have already discovered in the game. Tur
 
 Use **Mark point** to save a stand, a sighting or any other point, with a name and a note. Drag the marker to move it. These points exist only in HerdScope, not in the game.
 
+### Equipment on the map
+
+In WOTH2, **Equipment** shows what you left on each map: tent, tripod stand, hunting blind, decoys and the vehicle. Hover over an icon to see its name. Positions come from the last time the game saved; what you pick up leaves the map on the next save.
+
 ### Clock and weather forecast
 
 Below the map you see the date, time and weather forecast from the last time the game saved. In WOTH2, each weather change shows how long until it happens, in hours and minutes, and the game time when it happens; the game shows the weather every 2 hours, so a change can fall between two of its lines. In WOTH2 each year has 3 days. When the year turns, animals in their last year of life die and new ones are born, depending on the state of the species in the habitat.
@@ -107,8 +111,9 @@ Below the map you see the date, time and weather forecast from the last time the
 
 Opens when you click a herd. It shows three lists: the living members, from oldest to youngest; the ones no longer in the save; and the ones you harvested. Click a list's title to collapse or open it. The choice applies to every herd and is kept the next time you open the app.
 
-The "No longer in the save" list shows the animals you wrote down that left the save. With "Not found" on, it also shows animals without notes that left the herd with no harvest recorded, up to 10, most recent first, with the reason and the save in which it showed up. An animal you shot but have not harvested yet stays in this list until you harvest it; once the game records the harvest, it moves to the harvested list. In Hunting Simulator 3, it shows with the reason "Shot, not harvested yet" and leaves the members right away; if the game removes the carcass before the harvest, it stays in the list as "No harvest recorded". If the game does not save between the shot and the harvest, the animal goes straight to the harvested list.
+The "No longer in the save" list shows the animals you wrote down that left the save. With "Not found" on, it also shows animals without notes that left the herd with no harvest recorded, up to 10, most recent first, with the reason and the save in which it showed up. An animal you shot but have not harvested yet leaves the members right away and stays in this list with the reason "Shot, not harvested yet" until you harvest it; once the game records the harvest, it moves to the harvested list. If the game removes the carcass before the harvest, it stays in the list as "No harvest recorded" or, when that was the case, "In the last year of life". If the game does not save between the shot and the harvest, the animal goes straight to the harvested list.
 
+- The bullet next to the age marks an animal hit by a shot and still alive. It only appears with "Not found" on.
 - **Fitness** (WOTH2) or **Genetic potential** (HS3) is the genetic quality of the animal. The highest in the herd is highlighted.
 - In HS3, a star without a number on the map marks the herds and groups with at least one animal above 90% genetic potential. It does not show for Ranger.
 - **Best trophy** is the highest number of stars written down among the living animals of the herd. It is the same as the ★ badge on the map. Animals harvested or gone from the save do not count.
@@ -156,6 +161,8 @@ The **Indicator** column sums up the quality of the living animals in the herd:
 At the Ranger level, the column is not shown.
 
 Click the animal (or anywhere on the row) to go straight to the map: it opens on the right map, centered on the herd's position, with the herd selected and its notebook open at the side. The same works for lone animals. When you go back to **Herds**, the list keeps the same filters, order and page.
+
+The filters and the order are stored on this computer, separately for each save: when you close and reopen HerdScope, the screen comes back as it was. Use **Clear filters** to see everything again.
 
 ## History
 

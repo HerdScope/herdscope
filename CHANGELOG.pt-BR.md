@@ -2,6 +2,24 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.11 — 2026-12-27
+
+### Novo
+
+- **Geral:** no caderno do rebanho, um projétil ao lado da idade marca o animal vivo que já levou um tiro. Só aparece com "Não encontrados" ligado.
+- **WOTH2:** o mapa mostra os equipamentos que você deixou no mundo: barraca, tripé, abrigo, chamariz e veículo. A opção Equipamentos, em Mostrar, liga e desliga.
+
+### Melhorado
+
+- **Geral:** a tela Rebanhos lembra os últimos filtros e a ordem da lista, separados por save, mesmo depois de fechar o app.
+- **Geral:** a cor escolhida na anotação pinta também o ícone do animal no mapa, e não só o contorno.
+
+### Corrigido
+
+- **Geral:** Painel, Mapa, Histórico e Rebanhos, abertos logo que o app iniciava, podiam ficar com o aviso "Nenhum save importado ainda". Agora eles carregam sozinhos assim que os saves são lidos.
+- **WOTH2:** o animal abatido e ainda não recolhido aparece como "Abatido, não recolhido". Antes, ele aparecia como se tivesse só saído do save ou, em alguns casos, continuava entre os vivos.
+- **WOTH2:** alguns rebanhos apareciam sem nenhuma zona de necessidade no mapa.
+
 ## 1.0.10 — 2026-12-26
 
 ### Novo
