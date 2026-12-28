@@ -2,6 +2,26 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.12 — 2026-12-28
+
+### Novo
+
+- **Geral:** o menu da esquerda ganhou ícones e pode ser recolhido para sobrar mais espaço. O app lembra a sua escolha.
+- **WOTH2:** o painel do rebanho mostra o tamanho estimado dele com o estado atual da espécie na região, e a faixa em cada estado possível ali.
+- **WOTH2:** no caderno do rebanho, uma gota vermelha marca o animal ferido mortalmente que ainda está vivo. Só aparece com "Não encontrados" ligado.
+- **HS3:** o painel mostra quantos animais estavam em cada tipo de zona no último save, e a zona ocupada fica mais cheia no mapa. Só aparece com "Não encontrados" ligado.
+- **HS3:** o painel do rebanho lista também os animais que vivem fora dele e usam as mesmas zonas, quase sempre machos. Só aparece com "Não encontrados" ligado.
+
+### Melhorado
+
+- **Geral:** o arquivo do histórico não cresce mais sem parar. Os últimos dias ficam com todas as gravações, e os mais antigos viram um resumo do dia na linha do tempo. Abates, anotações, pontos marcados e o gráfico da população não mudam. Antes da primeira limpeza, o app guarda uma cópia do histórico.
+- **Geral:** o título Membros, no painel do rebanho, mostra o total de animais.
+- **HS3:** urso, puma, lince e raposa abatidos e ainda não recolhidos aparecem como "Abatido, não recolhido".
+
+### Corrigido
+
+- **HS3:** alguns ursos, pumas, linces e raposas apareciam no grupo de zonas errado ou ficavam sem painel no mapa.
+
 ## 1.0.11 — 2026-12-27
 
 ### Novo

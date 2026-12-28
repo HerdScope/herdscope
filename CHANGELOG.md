@@ -2,6 +2,26 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.12 — 2026-12-28
+
+### New
+
+- **General:** the menu on the left now has icons and can be collapsed to leave more room. The app remembers your choice.
+- **WOTH2:** the herd panel shows the estimated herd size with the current state of the species in the region, and the range for each state possible there.
+- **WOTH2:** in the herd notebook, a red drop marks a mortally wounded animal that is still alive. It only shows with "Not found" on.
+- **HS3:** the panel shows how many animals were in each type of zone in the last save, and the zone in use has a stronger fill on the map. It only shows with "Not found" on.
+- **HS3:** the herd panel also lists the animals that live outside the herd and use the same zones, nearly always males. It only shows with "Not found" on.
+
+### Improved
+
+- **General:** the history file no longer keeps growing. The last few days keep every save, and older days become a day summary in the timeline. Kills, notes, marked points and the population chart do not change. Before the first cleanup, the app keeps a copy of the history.
+- **General:** the Members title, in the herd panel, shows the total number of animals.
+- **HS3:** bears, cougars, bobcats and foxes you shot but have not harvested yet show as "Shot, not harvested yet".
+
+### Fixed
+
+- **HS3:** some bears, cougars, bobcats and foxes showed up in the wrong group of zones or had no panel on the map.
+
 ## 1.0.11 — 2026-12-27
 
 ### New

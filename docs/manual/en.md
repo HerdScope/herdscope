@@ -12,6 +12,8 @@ HerdScope reads the saves of your hunting games and shows maps, herds and need z
 
 Keep HerdScope open while you play: it reads the save a few seconds after each time the game writes it. If it is closed, it reads only the latest save when you open it, and the history is less detailed.
 
+The menu on the left can show only the icons, to leave more room: click **Collapse menu**, next to the app name. Hover over an icon to see the name of the screen, and click **Expand menu** to bring the names back. HerdScope remembers your choice.
+
 ### If your saves do not appear
 
 - Open the game and play until it saves.
@@ -85,9 +87,11 @@ The image does not come with HerdScope: it is taken from the game installed on y
 Each herd has zones for resting, feeding and drinking, and the panel shows when the species uses each type. Times follow the game clock.
 
 - A dashed outline is a zone you have not found in the game yet.
-- In WOTH2, the size of the circle is the area of the zone. For a few herds, such as mission herds, the game gives only the center, and all circles have the same size.
-- In HS3, the circle marks only the center of the zone. The stronger shade is a zone the herd uses often; the lighter one is rarely visited.
-- In HS3, feeding and drinking share one active period: the animals switch between the two. The save does not say what they are doing at that moment.
+- In WOTH2, the size of the circle is the area of the zone. For a few herds, such as mission herds, the game gives only the center, and all circles have the same size. The stronger shade is a zone the herd uses often; the lighter one is rarely visited.
+- In HS3, the circle marks only the center of the zone.
+- In HS3, feeding and drinking share one active period: the animals switch between the two.
+- In HS3, with **Not found** on, the panel shows how many animals were in each type of zone in the last save, and the zone in use has a stronger fill on the map. For resting both zones are marked, because there is no telling which one it is. If the animals were on the move, or if there is any doubt, nothing is shown.
+- In HS3, some animals, nearly always males, live outside the herd and use the same zones. With **Not found** on, they are listed at the end of the panel, under "Without a herd, in this group's zones", with the zone from the last save. They may be far from the others and do not count as members.
 
 ### What you have not found yet
 
@@ -109,11 +113,13 @@ Below the map you see the date, time and weather forecast from the last time the
 
 ![Notebook of a herd, with the age, fitness and stars of each animal](img/en/caderno.webp)
 
-Opens when you click a herd. It shows three lists: the living members, from oldest to youngest; the ones no longer in the save; and the ones you harvested. Click a list's title to collapse or open it. The choice applies to every herd and is kept the next time you open the app.
+Opens when you click a herd. It shows three lists, each with its total in the title: the living members, from oldest to youngest; the ones no longer in the save; and the ones you harvested. Click a list's title to collapse or open it. The choice applies to every herd and is kept the next time you open the app.
 
-The "No longer in the save" list shows the animals you wrote down that left the save. With "Not found" on, it also shows animals without notes that left the herd with no harvest recorded, up to 10, most recent first, with the reason and the save in which it showed up. An animal you shot but have not harvested yet leaves the members right away and stays in this list with the reason "Shot, not harvested yet" until you harvest it; once the game records the harvest, it moves to the harvested list. If the game removes the carcass before the harvest, it stays in the list as "No harvest recorded" or, when that was the case, "In the last year of life". If the game does not save between the shot and the harvest, the animal goes straight to the harvested list.
+The "No longer in the save" list shows the animals you wrote down that left the save. With "Not found" on, it also shows animals without notes that left the herd with no harvest recorded, up to 10, most recent first, with the reason and the save in which it showed up. An animal you shot but have not harvested yet leaves the members right away and stays in this list with the reason "Shot, not harvested yet" until you harvest it; once the game records the harvest, it moves to the harvested list. If the game removes the carcass before the harvest, it stays in the list as "No harvest recorded" or, when that was the case, "In the last year of life". If the game does not save between the shot and the harvest, the animal goes straight to the harvested list. In HS3, bears, cougars, bobcats and foxes live without a herd and stay in this list only while the carcass is in the save.
 
 - The bullet next to the age marks an animal hit by a shot and still alive. It only appears with "Not found" on.
+- In WOTH2, a red drop in place of the bullet marks a mortally wounded animal: it is still alive and may get up and run, but it should die from the wound. It stays among the members until it dies; then it shows as "Shot, not harvested yet". It also only appears with "Not found" on.
+- The estimated size (WOTH2), below the members, is the number of animals the game gives the herd with the current state of the species in the region. Next to it is the range for each state possible there, with the current one highlighted. The game refills the herd up to this number, so it can have fewer animals after harvests, or more when the state has dropped. In public regions the species has a cap and never reaches Thriving. Some herds, such as those of a single animal, have the same size in any state.
 - **Fitness** (WOTH2) or **Genetic potential** (HS3) is the genetic quality of the animal. The highest in the herd is highlighted.
 - In HS3, a star without a number on the map marks the herds and groups with at least one animal above 90% genetic potential. It does not show for Ranger.
 - **Best trophy** is the highest number of stars written down among the living animals of the herd. It is the same as the ★ badge on the map. Animals harvested or gone from the save do not count.
@@ -170,6 +176,8 @@ The filters and the order are stored on this computer, separately for each save:
 
 The **Timeline** shows what changed between one save and the previous one: births, animals that arrived as adults, kills and deaths of old age. The save does not record the cause of death, so some animals appear as unexplained.
 
+To keep the history file from growing too much, the last few days keep every save, and older days keep only the last one: the timeline shows a "Day summary". Kills, the population chart, notes, marked points and the animals not found do not change. The cleanup runs by itself when the app opens.
+
 The **Kill log** has search, filters and the **Export CSV** button, which writes the list to a file for Excel.
 
 ## Settings
@@ -205,6 +213,7 @@ After donating, send the receipt to the email shown on the screen, saying whethe
 - Your player name and your Steam ID are not stored in the history.
 - HerdScope only uses the internet to look for and download new versions, from its page on GitHub. No data from your saves is sent.
 - Uninstalling HerdScope does not delete the history. To delete everything, remove the folder after uninstalling.
+- The `copias` folder keeps the 2 most recent copies the app made of the history: before the first cleanup and before actions that delete or update data.
 - To make a backup, close HerdScope and copy the whole folder.
 
 > Do not send your saves to other people or attach them to bug reports: they contain your Steam ID.

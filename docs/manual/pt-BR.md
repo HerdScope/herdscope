@@ -12,6 +12,8 @@ O HerdScope lê os saves dos seus jogos de caça e mostra mapas, rebanhos e zona
 
 Deixe o HerdScope aberto enquanto joga: ele lê o save alguns segundos depois de cada gravação do jogo. Se estiver fechado, ele lê só a gravação mais recente quando for aberto, e o histórico fica menos detalhado.
 
+O menu da esquerda pode mostrar só os ícones, para sobrar mais espaço: clique em **Recolher menu**, ao lado do nome do app. Passe o mouse sobre um ícone para ver o nome da tela, e clique em **Expandir menu** para os nomes voltarem. O HerdScope lembra a sua escolha.
+
 ### Se os seus saves não aparecerem
 
 - Abra o jogo e jogue até ele gravar.
@@ -85,9 +87,11 @@ A imagem não vem com o HerdScope: ela é tirada do jogo instalado no seu comput
 Cada rebanho tem zonas de descanso, alimentação e bebida, e o painel mostra os horários da espécie em cada tipo. Os horários são os do relógio do jogo.
 
 - O contorno tracejado é uma zona que você ainda não encontrou no jogo.
-- No WOTH2, o tamanho do círculo é a área da zona. Em poucos rebanhos, como os de missão, o jogo só dá o centro, e todos os círculos saem com o mesmo tamanho.
-- No HS3, o círculo marca só o centro da zona. O tom mais forte é a zona que o rebanho usa com frequência; o mais claro, a de visita rara.
-- No HS3, alimentação e bebida dividem um período ativo: os animais ora comem, ora bebem. O save não diz o que eles fazem naquele momento.
+- No WOTH2, o tamanho do círculo é a área da zona. Em poucos rebanhos, como os de missão, o jogo só dá o centro, e todos os círculos saem com o mesmo tamanho. O tom mais forte é a zona que o rebanho usa com frequência; o mais claro, a de visita rara.
+- No HS3, o círculo marca só o centro da zona.
+- No HS3, alimentação e bebida dividem um período ativo: os animais ora comem, ora bebem.
+- No HS3, com **Não encontrados** ligado, o painel mostra quantos animais estavam em cada tipo de zona no último save, e a zona ocupada fica mais cheia no mapa. No descanso as duas zonas são marcadas, porque não dá para saber qual delas é. Se os animais estavam a caminho, ou se não der para ter certeza, nada aparece.
+- No HS3, alguns animais, quase sempre machos, vivem fora do rebanho e usam as mesmas zonas. Com **Não encontrados** ligado, eles aparecem no fim do painel, em "Sem rebanho, nas zonas deste grupo", com a zona do último save. Podem estar longe dos outros e não contam como membros.
 
 ### O que você ainda não encontrou
 
@@ -109,11 +113,13 @@ Abaixo do mapa aparecem a data, a hora e a previsão do tempo da última gravaç
 
 ![Caderno de um rebanho, com idade, condicionamento e estrelas de cada animal](img/pt-BR/caderno.webp)
 
-Abre quando você clica num rebanho. Mostra três listas: os membros vivos, do mais velho ao mais novo; os que não estão mais no save; e os que você abateu. Clique no título de uma lista para recolhê-la ou abri-la. A escolha vale para todos os rebanhos e continua na próxima vez que você abrir o app.
+Abre quando você clica num rebanho. Mostra três listas, cada uma com o total no título: os membros vivos, do mais velho ao mais novo; os que não estão mais no save; e os que você abateu. Clique no título de uma lista para recolhê-la ou abri-la. A escolha vale para todos os rebanhos e continua na próxima vez que você abrir o app.
 
-A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. O animal abatido e ainda não recolhido já sai dos membros e fica nessa lista com o motivo "Abatido, não recolhido" até a recolha; quando o jogo grava o abate, ele passa para os abatidos. Se o jogo apagar a carcaça antes da recolha, ele continua na lista como "Sem abate registrado" ou, se era o caso, "No último ano de vida". Se o jogo não gravar o save entre o tiro e a recolha, o animal vai direto para os abatidos.
+A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. O animal abatido e ainda não recolhido já sai dos membros e fica nessa lista com o motivo "Abatido, não recolhido" até a recolha; quando o jogo grava o abate, ele passa para os abatidos. Se o jogo apagar a carcaça antes da recolha, ele continua na lista como "Sem abate registrado" ou, se era o caso, "No último ano de vida". Se o jogo não gravar o save entre o tiro e a recolha, o animal vai direto para os abatidos. No HS3, urso, puma, lince e raposa vivem sem rebanho e só ficam nessa lista enquanto a carcaça está no save.
 
 - O projétil ao lado da idade marca o animal atingido por um tiro e ainda vivo. Só aparece com "Não encontrados" ligado.
+- Em WOTH2, a gota vermelha no lugar do projétil marca o animal ferido mortalmente: ele ainda está vivo e pode se levantar e fugir, mas deve morrer do ferimento. Continua entre os membros até morrer; depois aparece como "Abatido, não recolhido". Também só aparece com "Não encontrados" ligado.
+- O tamanho estimado (WOTH2), abaixo dos membros, é o número de animais que o jogo dá ao rebanho com o estado atual da espécie na região. Ao lado aparece a faixa em cada estado possível ali, com o atual em destaque. O jogo repõe os animais até esse número; por isso o rebanho pode ter menos depois de abates, ou mais quando o estado piorou. Nas regiões públicas, a espécie tem um teto e não chega a Prosperante. Alguns rebanhos, como os de um animal só, têm o mesmo tamanho em qualquer estado.
 - **Condicionamento** (WOTH2) ou **Potencial genético** (HS3) é a qualidade genética do animal. O maior do rebanho aparece em destaque.
 - No HS3, uma estrela sem número no mapa marca os rebanhos e grupos com pelo menos um animal acima de 90% de potencial genético. Não aparece no Guarda Florestal.
 - **Maior troféu** é o maior número de estrelas anotado entre os animais vivos do rebanho. É o mesmo do selo ★ no mapa. Quem foi abatido ou saiu do save não conta.
@@ -170,6 +176,8 @@ Os filtros e a ordem ficam guardados neste computador, separados por save: ao fe
 
 A **Linha do tempo** mostra o que mudou entre uma gravação do save e a anterior: nascimentos, animais que chegaram adultos, abates e mortes por idade. O save não grava a causa da morte, então alguns animais aparecem como sem explicação.
 
+Para o arquivo do histórico não crescer demais, os últimos dias ficam com todas as gravações, e os mais antigos, só com a última de cada dia: a linha do tempo mostra o "Resumo do dia". Os abates, o gráfico da população, as anotações, os pontos marcados e os animais não encontrados não mudam. A limpeza é feita sozinha quando o app abre.
+
 O **Registro de abates** tem busca, filtros e o botão **Exportar CSV**, que grava a lista num arquivo para o Excel.
 
 ## Configurações
@@ -205,6 +213,7 @@ Depois de doar, mande o comprovante para o e-mail mostrado na tela, dizendo se q
 - O seu nome de jogador e o seu Steam ID não são guardados no histórico.
 - O HerdScope só usa a internet para procurar e baixar versões novas, na página dele no GitHub. Nenhum dado dos seus saves é enviado.
 - Desinstalar o HerdScope não apaga o histórico. Para apagar tudo, remova a pasta depois de desinstalar.
+- A pasta `copias` guarda as 2 cópias mais recentes que o app fez do histórico: antes da primeira limpeza e antes de ações que apagam ou atualizam dados.
 - Para fazer uma cópia de segurança, feche o HerdScope e copie a pasta inteira.
 
 > Não envie os seus saves para outras pessoas nem os anexe em relatos de erro: eles contêm o seu Steam ID.
