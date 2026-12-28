@@ -2,6 +2,20 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.14 — 2026-12-28
+
+### Improved
+
+- **General:** when you open a herd's panel, the map centers on that herd without changing the zoom.
+- **General:** in the herd panel, the list of animals no longer in the save is now three: "Shot, not harvested yet", "Died in the last year of life" and "No harvest recorded". They only show with "Not found" on.
+- **General:** the map remembers its filters when you switch screens or close the app. When you reach it from another screen, such as Herds, it opens with the default filters, so nothing stays hidden.
+- **General:** the sex and zone filters are gone from the map. The Zones option, under Show, is still there.
+- **HS3:** in the herd panel, the animals without a herd that use the same zones now come right after the members.
+
+### Fixed
+
+- **HS3:** an animal you had just shot could show up among the members, as hit and still alive. It now goes straight to "Shot, not harvested yet".
+
 ## 1.0.12 — 2026-12-28
 
 ### New

@@ -71,10 +71,10 @@ No HS3, o save guarda também cada tiro. Por isso aparecem a média de cada item
 
 ![Mapa com rebanhos, divisas dos habitats e descobertas](img/pt-BR/mapa.webp)
 
-Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que aparece: rebanhos, zonas, animais, abates, os seus pontos, os equipamentos (WOTH2) e o jogador. Os botões **Filtros**, **Painel** e **Calendário / Previsão tempo** escondem partes da tela para o mapa ficar maior. No filtro **Espécie** você pode marcar mais de uma ao mesmo tempo.
+Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que aparece: rebanhos, zonas, animais, abates, os seus pontos, os equipamentos (WOTH2) e o jogador. Os botões **Filtros**, **Painel** e **Calendário / Previsão tempo** escondem partes da tela para o mapa ficar maior. No filtro **Espécie** você pode marcar mais de uma ao mesmo tempo. O mapa guarda essas escolhas neste computador e volta com elas quando você troca de tela ou reabre o app; as espécies e "Falta verificar" são de cada mapa. Quando você abre um rebanho a partir de outra tela, o mapa vem com os filtros no padrão, para nada esconder o rebanho; as suas escolhas voltam quando você abre o mapa pelo menu.
 
 - Clique num rebanho para ver as zonas e o caderno dele. No HS3, vale também para as aves e os outros animais sem rebanho, como o lince, a raposa, o puma e o urso. Esses quatro contam como rebanhos; **Aves e animais pequenos** mostra ou esconde só as aves, os coelhos, as lebres e os cães-da-pradaria.
-- Clique num rebanho com o botão direito para abrir a anotação. A cor escolhida ali pinta o ícone do rebanho no mapa.
+- Clique num rebanho com o botão direito para abrir a anotação. Quando o painel abre, o mapa centraliza o rebanho escolhido. A cor escolhida ali pinta o ícone do rebanho no mapa.
 - Use **Filtros do jogo** para ligar os pontos de interesse, os nomes das regiões, as estradas e a névoa do mapa.
 - Clique em **Eu** para levar o mapa até onde você está. É a posição do último save, não em tempo real.
 
@@ -91,7 +91,7 @@ Cada rebanho tem zonas de descanso, alimentação e bebida, e o painel mostra os
 - No HS3, o círculo marca só o centro da zona.
 - No HS3, alimentação e bebida dividem um período ativo: os animais ora comem, ora bebem.
 - No HS3, com **Não encontrados** ligado, o painel mostra quantos animais estavam em cada tipo de zona no último save, e a zona ocupada fica mais cheia no mapa. No descanso as duas zonas são marcadas, porque não dá para saber qual delas é. Se os animais estavam a caminho, ou se não der para ter certeza, nada aparece.
-- No HS3, alguns animais, quase sempre machos, vivem fora do rebanho e usam as mesmas zonas. Com **Não encontrados** ligado, eles aparecem no fim do painel, em "Sem rebanho, nas zonas deste grupo", com a zona do último save. Podem estar longe dos outros e não contam como membros.
+- No HS3, alguns animais, quase sempre machos, vivem fora do rebanho e usam as mesmas zonas. Com **Não encontrados** ligado, eles aparecem logo depois dos membros, em "Sem rebanho, nas zonas deste grupo", com a zona do último save. Podem estar longe dos outros e não contam como membros.
 
 ### O que você ainda não encontrou
 
@@ -113,12 +113,21 @@ Abaixo do mapa aparecem a data, a hora e a previsão do tempo da última gravaç
 
 ![Caderno de um rebanho, com idade, condicionamento e estrelas de cada animal](img/pt-BR/caderno.webp)
 
-Abre quando você clica num rebanho. Mostra três listas, cada uma com o total no título: os membros vivos, do mais velho ao mais novo; os que não estão mais no save; e os que você abateu. Clique no título de uma lista para recolhê-la ou abri-la. A escolha vale para todos os rebanhos e continua na próxima vez que você abrir o app.
+Abre quando você clica num rebanho. Mostra os membros vivos, do mais velho ao mais novo, e depois os que não estão mais entre eles, em listas separadas, cada uma com o total no título. Só aparecem as listas que têm algum animal. Clique no título de uma lista para recolhê-la ou abri-la. A escolha vale para todos os rebanhos e continua na próxima vez que você abrir o app.
 
-A lista "Não estão mais no save" mostra os animais anotados que sumiram do save. Com "Não encontrados" ligado, ela mostra também os animais sem anotação que saíram do rebanho sem abate registrado, até 10, do mais recente para o mais antigo, com o motivo e o save em que isso apareceu. O animal abatido e ainda não recolhido já sai dos membros e fica nessa lista com o motivo "Abatido, não recolhido" até a recolha; quando o jogo grava o abate, ele passa para os abatidos. Se o jogo apagar a carcaça antes da recolha, ele continua na lista como "Sem abate registrado" ou, se era o caso, "No último ano de vida". Se o jogo não gravar o save entre o tiro e a recolha, o animal vai direto para os abatidos. No HS3, urso, puma, lince e raposa vivem sem rebanho e só ficam nessa lista enquanto a carcaça está no save.
+As listas de quem não está mais entre os membros:
+
+- "Abatidos e não recolhidos": receberam tiro, morreram e ainda não foram recolhidos. Aparecem todos. Quando o jogo grava a recolha, passam para os abatidos.
+- "Abatidos": os que você abateu e recolheu.
+- "Mortos no último ano de vida": sumiram do save sem abate registrado quando estavam no último ano de vida. Aparecem os 20 mais recentes, separados pelo save em que já não estavam.
+- "Sem abate registrado": sumiram do save antes do último ano de vida, sem explicação no save. Aparecem os 20 mais recentes, separados do mesmo jeito, e os que você anotou.
+
+Todas, menos a dos abatidos, precisam de "Não encontrados" ligado. Com ele desligado, aparecem só os animais anotados por você, em "Anotados que não estão mais no save".
+
+Se o jogo apagar a carcaça antes da recolha, o animal passa para "Mortos no último ano de vida" ou "Sem abate registrado", conforme a idade. Se o jogo não gravar o save entre o tiro e a recolha, ele vai direto para os abatidos. No HS3, urso, puma, lince e raposa vivem sem rebanho e só ficam nos não recolhidos enquanto a carcaça está no save.
 
 - O projétil ao lado da idade marca o animal atingido por um tiro e ainda vivo. Só aparece com "Não encontrados" ligado.
-- Em WOTH2, a gota vermelha no lugar do projétil marca o animal ferido mortalmente: ele ainda está vivo e pode se levantar e fugir, mas deve morrer do ferimento. Continua entre os membros até morrer; depois aparece como "Abatido, não recolhido". Também só aparece com "Não encontrados" ligado.
+- Em WOTH2, a gota vermelha no lugar do projétil marca o animal ferido mortalmente: ele ainda está vivo e pode se levantar e fugir, mas deve morrer do ferimento. Continua entre os membros até morrer; depois aparece em "Abatidos e não recolhidos". Também só aparece com "Não encontrados" ligado.
 - O tamanho estimado (WOTH2), abaixo dos membros, é o número de animais que o jogo dá ao rebanho com o estado atual da espécie na região. Ao lado aparece a faixa em cada estado possível ali, com o atual em destaque. O jogo repõe os animais até esse número; por isso o rebanho pode ter menos depois de abates, ou mais quando o estado piorou. Nas regiões públicas, a espécie tem um teto e não chega a Prosperante. Alguns rebanhos, como os de um animal só, têm o mesmo tamanho em qualquer estado.
 - **Condicionamento** (WOTH2) ou **Potencial genético** (HS3) é a qualidade genética do animal. O maior do rebanho aparece em destaque.
 - No HS3, uma estrela sem número no mapa marca os rebanhos e grupos com pelo menos um animal acima de 90% de potencial genético. Não aparece no Guarda Florestal.

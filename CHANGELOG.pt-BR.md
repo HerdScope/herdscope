@@ -2,6 +2,20 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.14 — 2026-12-28
+
+### Melhorado
+
+- **Geral:** ao abrir o painel de um rebanho, o mapa se centraliza nele, sem mudar a aproximação.
+- **Geral:** no painel do rebanho, a lista de animais que não estão mais no save virou três: "Abatidos e não recolhidos", "Mortos no último ano de vida" e "Sem abate registrado". Só aparecem com "Não encontrados" ligado.
+- **Geral:** o mapa lembra os filtros quando você troca de tela ou fecha o app. Quando você chega nele por outra tela, como Rebanhos, ele abre com os filtros no padrão, para nada ficar escondido.
+- **Geral:** os filtros por sexo e por zona saíram do mapa. A opção Zonas, em Mostrar, continua.
+- **HS3:** no painel do rebanho, os animais sem rebanho que usam as mesmas zonas aparecem logo depois dos membros.
+
+### Corrigido
+
+- **HS3:** um animal que você acabou de abater podia aparecer entre os membros, como atingido e ainda vivo. Agora ele vai direto para "Abatidos e não recolhidos".
+
 ## 1.0.12 — 2026-12-28
 
 ### Novo
