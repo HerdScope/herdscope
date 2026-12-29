@@ -2,6 +2,23 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.15 — 2026-12-29
+
+### New
+
+- **General:** on the map, you now show up as the same arrow the game uses, pointing where you were looking the last time the game saved.
+- **General:** the "Points of interest" option, under Show, hides the game's places from the map, such as cabins, camps, hunting stands and towers.
+- **WOTH2:** each habitat's name now comes with its type, public or private, on the map and on the other screens.
+
+### Improved
+
+- **General:** the icon of the selected herd is larger than the others on the map, with a gold outline.
+
+### Fixed
+
+- **WOTH2:** with two identical animals in the same herd, the notebook could mix up the one you had already harvested with the one still waiting to be harvested.
+- **WOTH2:** the state of a species in a region now follows the same rule as the game. Some were shown as Healthy in regions where they can only reach Stable, and others as Stable when they were already Vulnerable. The estimated herd size for each state was corrected too.
+
 ## 1.0.14 — 2026-12-28
 
 ### Improved

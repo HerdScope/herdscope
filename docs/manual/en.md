@@ -71,12 +71,12 @@ In HS3 the save also keeps each shot. That is why you see your average for each 
 
 ![Map with herds, habitat borders and discoveries](img/en/mapa.webp)
 
-Choose the save and the map at the top of the screen. Under **Show**, turn on and off what appears: herds, zones, animals, kills, your points, equipment (WOTH2) and the player. The **Filters**, **Panel** and **Calendar / Forecast** buttons hide parts of the screen to make the map larger. In the **Species** filter you can tick more than one at the same time. The map stores these choices on this computer and keeps them when you change screens or reopen the app; the species and "Still to check" belong to each map. When you open a herd from another screen, the map comes with the default filters, so nothing hides the herd; your choices come back when you open the map from the menu.
+Choose the save and the map at the top of the screen. Under **Show**, turn on and off what appears: herds, zones, animals, kills, your points, equipment (WOTH2), the player and the game's points of interest. The **Filters**, **Panel** and **Calendar / Forecast** buttons hide parts of the screen to make the map larger. In the **Species** filter you can tick more than one at the same time. The map stores these choices on this computer and keeps them when you change screens or reopen the app; the species and "Still to check" belong to each map. When you open a herd from another screen, the map comes with the default filters, so nothing hides the herd; your choices come back when you open the map from the menu.
 
 - Click a herd to see its zones and notebook. In HS3 this also works for birds and other animals without a herd, such as the bobcat, the fox, the cougar and the bear. Those four count as herds; **Birds and small animals** shows or hides only birds, rabbits, hares and prairie dogs.
-- Right-click a herd to open its note. When the panel opens, the map centers the herd you chose. The color you pick there paints the herd icon on the map.
-- Use **Game filters** to turn on points of interest, region names, roads and the map fog.
-- Click **Me** to move the map to where you are. It is the position in the last save, not in real time.
+- Right-click a herd to open its note. When the panel opens, the map centers the herd you chose, and its icon becomes larger than the others, with a gold outline. The color you pick there paints the herd icon on the map.
+- Use **Game filters** to choose which types of points of interest appear and to turn on region names, roads and the map fog. In WOTH2, the region name comes with the habitat type: public or private.
+- Click **Me** to move the map to where you are. The arrow is the same as in the game and points where you were looking. Position and direction come from the last save, not in real time. Without the game installed, a yellow dot appears instead of the arrow.
 
 ### Map image
 

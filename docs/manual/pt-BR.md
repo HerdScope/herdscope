@@ -71,12 +71,12 @@ No HS3, o save guarda também cada tiro. Por isso aparecem a média de cada item
 
 ![Mapa com rebanhos, divisas dos habitats e descobertas](img/pt-BR/mapa.webp)
 
-Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que aparece: rebanhos, zonas, animais, abates, os seus pontos, os equipamentos (WOTH2) e o jogador. Os botões **Filtros**, **Painel** e **Calendário / Previsão tempo** escondem partes da tela para o mapa ficar maior. No filtro **Espécie** você pode marcar mais de uma ao mesmo tempo. O mapa guarda essas escolhas neste computador e volta com elas quando você troca de tela ou reabre o app; as espécies e "Falta verificar" são de cada mapa. Quando você abre um rebanho a partir de outra tela, o mapa vem com os filtros no padrão, para nada esconder o rebanho; as suas escolhas voltam quando você abre o mapa pelo menu.
+Escolha o save e o mapa no alto da tela. Em **Mostrar**, ligue e desligue o que aparece: rebanhos, zonas, animais, abates, os seus pontos, os equipamentos (WOTH2), o jogador e os pontos de interesse do jogo. Os botões **Filtros**, **Painel** e **Calendário / Previsão tempo** escondem partes da tela para o mapa ficar maior. No filtro **Espécie** você pode marcar mais de uma ao mesmo tempo. O mapa guarda essas escolhas neste computador e volta com elas quando você troca de tela ou reabre o app; as espécies e "Falta verificar" são de cada mapa. Quando você abre um rebanho a partir de outra tela, o mapa vem com os filtros no padrão, para nada esconder o rebanho; as suas escolhas voltam quando você abre o mapa pelo menu.
 
 - Clique num rebanho para ver as zonas e o caderno dele. No HS3, vale também para as aves e os outros animais sem rebanho, como o lince, a raposa, o puma e o urso. Esses quatro contam como rebanhos; **Aves e animais pequenos** mostra ou esconde só as aves, os coelhos, as lebres e os cães-da-pradaria.
-- Clique num rebanho com o botão direito para abrir a anotação. Quando o painel abre, o mapa centraliza o rebanho escolhido. A cor escolhida ali pinta o ícone do rebanho no mapa.
-- Use **Filtros do jogo** para ligar os pontos de interesse, os nomes das regiões, as estradas e a névoa do mapa.
-- Clique em **Eu** para levar o mapa até onde você está. É a posição do último save, não em tempo real.
+- Clique num rebanho com o botão direito para abrir a anotação. Quando o painel abre, o mapa centraliza o rebanho escolhido, e o ícone dele fica maior que os outros, com contorno dourado. A cor escolhida ali pinta o ícone do rebanho no mapa.
+- Use **Filtros do jogo** para escolher quais tipos de pontos de interesse aparecem e ligar os nomes das regiões, as estradas e a névoa do mapa. No WOTH2, o nome da região vem com o tipo do habitat: público ou privado.
+- Clique em **Eu** para levar o mapa até onde você está. A seta é a mesma do jogo e aponta para onde você olhava. A posição e a direção são as do último save, não em tempo real. Sem o jogo instalado, aparece um ponto amarelo no lugar da seta.
 
 ### Imagem do mapa
 

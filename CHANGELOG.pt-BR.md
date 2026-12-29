@@ -2,6 +2,23 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.15 — 2026-12-29
+
+### Novo
+
+- **Geral:** no mapa, você agora aparece com a mesma seta do jogo, apontando para onde estava olhando na última gravação.
+- **Geral:** a opção "Pontos de interesse", em Mostrar, esconde do mapa os lugares do jogo, como cabanas, acampamentos, postos de caça e torres.
+- **WOTH2:** o nome de cada habitat vem com o tipo dele, público ou privado, no mapa e nas outras telas.
+
+### Melhorado
+
+- **Geral:** o ícone do rebanho selecionado fica maior que os outros no mapa, com contorno dourado.
+
+### Corrigido
+
+- **WOTH2:** com dois animais iguais no mesmo rebanho, o caderno podia confundir o que você já tinha recolhido com o que ainda faltava recolher.
+- **WOTH2:** o estado da espécie na região agora segue a mesma regra do jogo. Algumas apareciam como Saudável em regiões onde só podem chegar a Estável, e outras como Estável quando já estavam em Vulnerável. O tamanho estimado do rebanho em cada estado também foi corrigido.
+
 ## 1.0.14 — 2026-12-28
 
 ### Melhorado
