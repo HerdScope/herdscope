@@ -2,6 +2,15 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.16 — 2026-12-30
+
+### New
+
+- **General:** the Missions screen, in the menu, brings together the WOTH2 missions and challenges and the HS3 contracts, split into All, Pending and Completed, with objectives, progress and reward.
+- **General:** from the mission straight to the map: when an objective asks for an animal with certain traits, a button highlights on the map the herds that have one like it. Without spoiler mode, only the ones you have already found are included; at the Ranger level, the option is not shown.
+- **WOTH2:** the Missions screen shows your rank, level, the XP you still need, your money and what the next level unlocks.
+- **HS3:** the Missions screen shows your money, Field Points and reputation with each character. Daily contracts go from the easiest to the hardest.
+
 ## 1.0.15 — 2026-12-29
 
 ### New

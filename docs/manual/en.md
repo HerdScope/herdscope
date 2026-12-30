@@ -179,6 +179,41 @@ Click the animal (or anywhere on the row) to go straight to the map: it opens on
 
 The filters and the order are stored on this computer, separately for each save: when you close and reopen HerdScope, the screen comes back as it was. Use **Clear filters** to see everything again.
 
+## Missions
+
+![Mission open on the Missions screen, with the button that leads to the herds on the map](img/en/missoes.webp)
+
+The WOTH2 missions and challenges and the HS3 contracts, with the progress from the last save. Choose between **All**, **Pending** and **Completed**, filter, or search by name. The list is grouped by type; click a group's title to collapse or expand it. Click a mission to see its objectives, requirements and reward.
+
+The names and descriptions come from the game installed on your computer. Without it, the list shows only the objectives.
+
+### From the mission straight to the map
+
+Need a mature male, or an animal with a certain fitness? HerdScope shows you where to look:
+
+1. Open the mission or contract.
+2. On the objective, click the button that says how many match, such as "Show the 6 matching herds on the map".
+3. The map opens with those herds highlighted and the others faded. Hover over one of them to see how many animals match.
+4. Click **Remove highlight** to bring the map back to normal.
+
+![Map with the herds that match the mission highlighted](img/en/missoes-mapa.webp)
+
+What the app checks:
+
+- In WOTH2: sex, life stage, fitness and stars. The stars are the ones you wrote down or, without them, the app's estimate.
+- In HS3: age, sex, genetic potential and minimum weight. The save does not have the weight of a living animal: the app predicts it from the species, sex and age, and it can be wrong.
+
+Good to know:
+
+- Only the herds you have already found are included. To include the others, turn on **Not found** on the map.
+- The button shows up on missions you have not completed yet. If an HS3 objective asks only for the species, use the **Species** filter on the map. HS3 contracts that ask for a medal do not have the button.
+- In HS3, the save does not list birds, rabbits, hares and prairie dogs one by one, so the app cannot tell where a matching one is.
+- At the Ranger level, the option is not shown: finding the right animal is up to you.
+
+### Your progress
+
+The card at the top of the screen sums up where you stand. In WOTH2, it shows your rank, level, the XP you still need, your money and what the next level unlocks. In HS3, it shows your money, Field Points and reputation with each character.
+
 ## History
 
 ![Kill log with search, filters and export](img/en/historico.webp)

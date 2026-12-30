@@ -2,6 +2,15 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.16 — 2026-12-30
+
+### Novo
+
+- **Geral:** a tela Missões, no menu, reúne as missões e os desafios do WOTH2 e os contratos do HS3, separados em Todas, Pendentes e Concluídas, com objetivos, andamento e recompensa.
+- **Geral:** da missão direto para o mapa: quando o objetivo pede um animal com certas características, um botão destaca no mapa os rebanhos que têm um assim. Sem o modo spoiler, só entram os que você já encontrou; no nível Guarda Florestal, a opção não aparece.
+- **WOTH2:** a tela Missões mostra a sua patente, o nível, o XP que falta, o dinheiro e o que o próximo nível libera.
+- **HS3:** a tela Missões mostra o seu dinheiro, os Pontos de Campo e a reputação com cada personagem. Os contratos diários vêm do mais fácil ao mais difícil.
+
 ## 1.0.15 — 2026-12-29
 
 ### Novo

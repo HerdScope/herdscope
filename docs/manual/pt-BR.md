@@ -179,6 +179,41 @@ Clique no animal (ou em qualquer ponto da linha) para ir direto ao mapa: ele abr
 
 Os filtros e a ordem ficam guardados neste computador, separados por save: ao fechar e abrir o HerdScope, a tela volta como estava. Use **Limpar filtros** para ver tudo de novo.
 
+## Missões
+
+![Missão aberta na tela Missões, com o botão que leva aos rebanhos no mapa](img/pt-BR/missoes.webp)
+
+As missões e os desafios do WOTH2 e os contratos do HS3, com o andamento da última gravação do save. Escolha entre **Todas**, **Pendentes** e **Concluídas**, filtre ou busque pelo nome. A lista é agrupada por tipo; clique no título de um grupo para recolher ou expandir. Clique em uma missão para ver os objetivos, as exigências e a recompensa.
+
+Os nomes e as descrições vêm do jogo instalado no seu computador. Sem ele, a lista mostra só os objetivos.
+
+### Da missão direto para o mapa
+
+Precisa de um macho veterano, ou de um animal com certo condicionamento? O HerdScope mostra onde procurar:
+
+1. Abra a missão ou o contrato.
+2. No objetivo, clique no botão que diz quantos atendem, como "Ver no mapa os 6 rebanhos que atendem".
+3. O mapa abre com esses rebanhos em destaque e os outros apagados. Passe o mouse sobre um deles para ver quantos animais atendem.
+4. Clique em **Tirar destaque** para o mapa voltar ao normal.
+
+![Mapa com os rebanhos que atendem à missão em destaque](img/pt-BR/missoes-mapa.webp)
+
+O que o app confere:
+
+- No WOTH2: sexo, fase da vida, condicionamento e estrelas. As estrelas são as que você anotou ou, sem elas, a previsão do app.
+- No HS3: idade, sexo, potencial genético e peso mínimo. O save não diz o peso de um animal vivo: o app faz uma previsão pela espécie, pelo sexo e pela idade, e ela pode errar.
+
+Bom saber:
+
+- Só entram os rebanhos que você já encontrou. Para incluir os outros, ligue **Não encontrados** no mapa.
+- O botão aparece nas missões ainda não concluídas. Se o objetivo do HS3 pede só a espécie, use o filtro **Espécie** do mapa. Contratos do HS3 que pedem medalha não têm o botão.
+- No HS3, o save não traz as aves, os coelhos, as lebres e os cães-da-pradaria um a um, então o app não sabe onde há um que atende.
+- No nível Guarda Florestal, a opção não aparece: encontrar o animal certo é com você.
+
+### Seu progresso
+
+O cartão no alto da tela resume como você está. No WOTH2, mostra a patente, o nível, o XP que falta, o dinheiro e o que o próximo nível libera. No HS3, mostra o dinheiro, os Pontos de Campo e a reputação com cada personagem.
+
 ## Histórico
 
 ![Registro de abates com busca, filtros e exportação](img/pt-BR/historico.webp)
