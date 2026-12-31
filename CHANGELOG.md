@@ -2,6 +2,25 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.17 — 2026-12-31
+
+### New
+
+- **General:** you can have more than one save in the same game folder, such as your main one and a test one. Each has its own history, notes, name, level and spoiler mode.
+- **General:** you can swap one save for another from the app, in Settings, with the game closed and Steam Cloud turned off for it. The save in use is copied first. You can also bring in a save from somewhere else: `.nrgs` for WOTH2, `.sav` for HS3 or a `.zip` with the save inside.
+- **General:** a stored save can be removed from the app with the trash button in Settings. The game file is not changed.
+- **WOTH2:** when importing Toybox notes, you choose which save receives them.
+
+### Improved
+
+- **General:** the save and map you choose apply to every screen until you choose another, even after closing the app.
+- **WOTH2:** challenges now count the total of all stages, as on the game's screen. Before, the count covered only the current stage.
+- **General:** the app's database changes in this version. After updating, you cannot go back to 1.0.16 with the same history.
+
+### Fixed
+
+- **General:** in a small window, the map could cover the calendar and the weather forecast.
+
 ## 1.0.16 — 2026-12-30
 
 ### New

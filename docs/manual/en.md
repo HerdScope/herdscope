@@ -2,7 +2,7 @@
 
 HerdScope reads the saves of your hunting games and shows maps, herds and need zones. It works with **Way of the Hunter 2** (WOTH2) and **Hunting Simulator 3** (HS3), on Windows.
 
-> HerdScope only reads the saves: it never changes the games or their files. It is an independent project, not affiliated with the studios that make the games.
+> HerdScope only reads the saves and never changes the games. The only exception is swapping a save in Settings, which happens only when you ask. It is an independent project, not affiliated with the studios that make the games.
 
 ## Installing and getting started
 
@@ -19,6 +19,34 @@ The menu on the left can show only the icons, to leave more room: click **Collap
 - Open the game and play until it saves.
 - In **Settings**, under **Saves**, check that the folder is right. Use **Choose folder…** if the game saves somewhere else, or **Add folder…** to follow more than one.
 - Check that the save is ticked in the list of saves found.
+
+### Subfolders and saves in Settings
+
+Each save subfolder found has its own block, with its path (the Steam account number is shortened):
+
+- **Change subfolder…** makes the app read that save from another folder. The folder can have any name, as long as it has the game's save file. The history and notes are kept.
+- **Friendly name** is the name of the save on every screen.
+- **Level for this save** and **Spoiler mode** apply only to that save. This way, a save played with no help always opens as Ranger and without spoilers, and your main one stays as you left it.
+- **Remove from the app…** is the trash button at the end of the line of a stored save. It deletes their kills, population history and notes from HerdScope. The game's file is not changed, and a copy of the database is kept first. The save in use cannot be removed.
+
+The save chosen at the top of a screen applies to all of them: Dashboard, Map, Herds, Missions and History open on it until you choose another, even after closing the app. If a swap takes it out of the game's folder, the screens move to the save that took its place. The map works the same way, with one choice for each save. The Map screen always shows one: with **All** chosen on the others, it opens on the last one you viewed.
+
+### Swapping saves in the app
+
+You can have more than one save in the same subfolder (your main one and a test one, for example) and swap them without touching the files. In **Settings**, under **Saves**:
+
+- **Swap to this save…** is the arrows button at the end of the line of a stored save.
+- **Swap for another file…** puts in the folder a save that the app does not know yet. After the swap, HerdScope asks what to do with it: use **Follow as another save**. The file can be `SaveData.nrgs` (WOTH2), `saveslot_0.sav` or another slot's (HS3), or a `.zip` with one save inside.
+
+Before allowing the swap, the app checks that:
+
+1. The game is closed. While it is open, the swap is blocked.
+2. Steam Cloud is off for the game. If it is on, it may undo the swap or erase progress. To turn it off: in Steam, right-click the game, go to Properties > General and turn off Steam Cloud. If the app cannot tell, it asks you to check.
+3. There is a file to put in. The app uses the copy it kept. If the save was swapped by hand before, there is no copy yet, and you choose the file.
+
+When you click **Swap now**, the save in use is copied and the copy is checked; only then does the other one take its place. If something goes wrong, the game's file stays as it was. The copies are in the `saves-guardados` folder, inside HerdScope's data folder: one for each save, always the most recent. **Remove from the app…** does not delete the copy.
+
+In HS3, only the slot's file is swapped. The game's menu may show the credits and date of the previous save until the game saves again.
 
 ## User levels
 
@@ -39,11 +67,13 @@ Shows a card for each save, with the date of the last import and its status:
 - **Read error**: the file could not be read. Try **Import now** after the game saves again.
 - **Not followed**: you unticked this save in the settings.
 - **Save replaced** or **Reading paused**: see below.
+- **Stored**: another save is in its place in the folder. Its history and notes are still there to look at.
 
 ### When the save is replaced
 
 If the save file becomes another game, a new game or an old copy, HerdScope stops reading and asks what to do:
 
+- **Follow as another save**: creates a new record just for the current file, with its own history and notes. The previous one is stored. When its file returns to the folder, the app recognizes it and goes back to it on its own.
 - **Clear and start over**: deletes this save's history and notes and reads the current file. A copy of the database is kept first.
 - **Do not read this save**: leaves everything as it is. Reading resumes on its own when the original save is back.
 - **Keep and continue**: shown when the file is an older copy of the same game (for example, after choosing a version in Steam Cloud). Use it if you will keep playing with that copy. The history stays.
@@ -232,7 +262,7 @@ The **Kill log** has search, filters and the **Export CSV** button, which writes
 - **Spoiler mode**: opens the map already showing what is left to find.
 - **Units:** metric or imperial.
 - **Language:** Portuguese or English. It also changes dates, numbers and the CSV file.
-- **Import Toybox notes**: WOTH2 only. Shows a preview and saves only when you confirm. Nothing is deleted.
+- **Import Toybox notes**: WOTH2 only. Under **Save that receives the notes**, choose which save gets them; it can also be a stored save. Shows a preview and saves only when you confirm. Nothing is deleted, and the other saves do not change.
 - **Updates**: finds and installs new versions of HerdScope.
 
 ### Updating HerdScope

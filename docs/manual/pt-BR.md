@@ -2,7 +2,7 @@
 
 O HerdScope lê os saves dos seus jogos de caça e mostra mapas, rebanhos e zonas de necessidade. Ele funciona com **Way of the Hunter 2** (WOTH2) e **Hunting Simulator 3** (HS3), no Windows.
 
-> O HerdScope só lê os saves: ele nunca altera os jogos nem os arquivos deles. É um projeto independente, sem vínculo com os estúdios que fazem os jogos.
+> O HerdScope só lê os saves e nunca altera os jogos. A única exceção é a troca de save em Configurações, que só acontece quando você pede. É um projeto independente, sem vínculo com os estúdios que fazem os jogos.
 
 ## Instalar e começar
 
@@ -19,6 +19,34 @@ O menu da esquerda pode mostrar só os ícones, para sobrar mais espaço: clique
 - Abra o jogo e jogue até ele gravar.
 - Em **Configurações**, na parte **Saves**, veja se a pasta é a certa. Use **Escolher pasta…** se o jogo grava em outro lugar, ou **Acrescentar pasta…** para acompanhar mais de uma.
 - Confira se o save está marcado na lista de saves encontrados.
+
+### Subpastas e saves em Configurações
+
+Cada subpasta de saves encontrada tem o seu bloco, com o caminho (o número da conta Steam aparece encurtado):
+
+- **Mudar subpasta…** faz o app ler esse save de outra pasta. A pasta pode ter qualquer nome, desde que tenha o arquivo de save do jogo. O histórico e as anotações continuam.
+- **Nome amigável** é o nome do save em todas as telas.
+- **Nível neste save** e **Modo spoiler** valem só para esse save. Assim, um save sem auxílio abre sempre como Guarda Florestal e sem spoiler, e o principal continua como você deixou.
+- **Remover do app…** é o botão de lixeira, no fim da linha dos saves guardados. Ele apaga do HerdScope os abates, a evolução da população e as anotações deles. O arquivo do jogo não é alterado, e uma cópia do banco de dados é guardada antes. O save em uso não pode ser removido.
+
+O save escolhido no alto de uma tela vale para todas: Painel, Mapa, Rebanhos, Missões e Histórico abrem nele até você escolher outro, mesmo depois de fechar o app. Se ele sair da pasta do jogo em uma troca, as telas passam para o save que entrou no lugar. O mapa funciona do mesmo jeito, com uma escolha para cada save. A tela Mapa mostra sempre um: com **Todos** escolhido nas outras, ela abre no último que você viu.
+
+### Trocar de save pelo app
+
+Você pode ter mais de um save na mesma subpasta (o principal e um de teste, por exemplo) e trocar um pelo outro sem mexer nos arquivos. Em **Configurações**, na parte **Saves**:
+
+- **Trocar por este save…** é o botão de setas, no fim da linha de um save guardado.
+- **Trocar por outro arquivo…** põe na pasta um save que o app ainda não conhece. Depois da troca, o HerdScope pergunta o que fazer com ele: use **Acompanhar como outro save**. O arquivo pode ser o `SaveData.nrgs` (WOTH2), o `saveslot_0.sav` ou o de outro slot (HS3), ou um `.zip` com um save dentro.
+
+Antes de liberar a troca, o app confere:
+
+1. O jogo está fechado. Com ele aberto, a troca fica bloqueada.
+2. A Nuvem da Steam está desativada para o jogo. Ligada, ela pode desfazer a troca ou apagar progresso. Para desativar: na Steam, clique com o botão direito no jogo, entre em Propriedades > Geral e desligue a Nuvem Steam. Se o app não conseguir saber, ele pede que você confira.
+3. Existe um arquivo para entrar. O app usa a cópia que ele mesmo guardou. Se o save foi trocado à mão antes, ainda não há cópia, e você escolhe o arquivo.
+
+Ao clicar em **Trocar agora**, o save em uso é copiado e a cópia é conferida; só então o outro entra no lugar. Se algo der errado, o arquivo do jogo fica como estava. As cópias ficam na pasta `saves-guardados`, dentro da pasta de dados do HerdScope: uma para cada save, sempre a mais recente. **Remover do app…** não apaga a cópia.
+
+No HS3, só o arquivo do slot é trocado. O menu do jogo pode mostrar os créditos e a data do save anterior até o jogo gravar de novo.
 
 ## Níveis de usuário
 
@@ -39,11 +67,13 @@ Mostra um cartão para cada save, com a data da última importação e a situaç
 - **Erro na leitura:** o arquivo não pôde ser lido. Tente **Importar agora** depois da próxima gravação do jogo.
 - **Não acompanhado:** você desmarcou este save em Configurações.
 - **Save trocado** ou **Leitura pausada:** veja a explicação a seguir.
+- **Guardado:** outro save está no lugar dele na pasta. O histórico e as anotações continuam disponíveis para consulta.
 
 ### Quando o save é trocado
 
 Se o arquivo do save virar outro jogo, um jogo novo ou uma cópia antiga, o HerdScope para de ler e pergunta o que fazer:
 
+- **Acompanhar como outro save:** cria um controle novo só para o arquivo atual, com histórico e anotações próprios. O anterior fica guardado. Quando o arquivo dele voltar à pasta, o app reconhece e volta para ele sozinho.
 - **Limpar e começar de novo:** apaga o histórico e as anotações deste save e lê o arquivo atual. Uma cópia do banco de dados é guardada antes.
 - **Não ler este save:** mantém tudo como está. A leitura volta sozinha quando o save original voltar.
 - **Manter e continuar:** aparece quando o arquivo é uma cópia mais antiga do mesmo jogo (por exemplo, depois de escolher uma versão na Steam Cloud). Use se você vai seguir jogando com ela. O histórico fica.
@@ -232,7 +262,7 @@ O **Registro de abates** tem busca, filtros e o botão **Exportar CSV**, que gra
 - **Modo spoiler:** abre o mapa já com o que falta encontrar.
 - **Unidades:** métrico ou imperial.
 - **Idioma:** português ou inglês. Muda também as datas, os números e o arquivo CSV.
-- **Importar anotações do Toybox:** só WOTH2. Mostra uma prévia e só grava quando você confirma. Nada é apagado.
+- **Importar anotações do Toybox:** só WOTH2. Escolha em **Save que recebe as anotações** qual save vai recebê-las; pode ser também um save guardado. Mostra uma prévia e só grava quando você confirma. Nada é apagado, e os outros saves não mudam.
 - **Atualizações:** procura e instala versões novas do HerdScope.
 
 ### Atualizar o HerdScope

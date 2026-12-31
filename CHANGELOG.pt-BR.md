@@ -2,6 +2,25 @@
 
 <!-- Gerado por tools/release/news.mjs a partir de docs/novidades. Não editar. -->
 
+## 1.0.17 — 2026-12-31
+
+### Novo
+
+- **Geral:** você pode ter mais de um save na mesma pasta do jogo, como o principal e um de teste. Cada um tem histórico, anotações, nome, nível e modo spoiler próprios.
+- **Geral:** a troca de um save pelo outro pode ser feita pelo app, em Configurações, com o jogo fechado e a Nuvem da Steam desativada para ele. O save em uso é copiado antes. Também dá para pôr na pasta um save de outro lugar: `.nrgs` no WOTH2, `.sav` no HS3 ou um `.zip` com o save dentro.
+- **Geral:** um save guardado pode ser removido do app, pelo botão de lixeira em Configurações. O arquivo do jogo não é alterado.
+- **WOTH2:** ao importar anotações do Toybox, você escolhe qual save vai recebê-las.
+
+### Melhorado
+
+- **Geral:** o save e o mapa que você escolhe valem em todas as telas, até você escolher outro, mesmo depois de fechar o app.
+- **WOTH2:** os desafios agora contam o total de todas as etapas, como na tela do jogo. Antes, a contagem era só a da etapa atual.
+- **Geral:** o banco de dados do app muda nesta versão. Depois de atualizar, não dá para voltar à 1.0.16 com o mesmo histórico.
+
+### Corrigido
+
+- **Geral:** com a janela pequena, o mapa podia cobrir o calendário e a previsão do tempo.
+
 ## 1.0.16 — 2026-12-30
 
 ### Novo
